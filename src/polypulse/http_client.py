@@ -45,7 +45,7 @@ def get_json(
             if response.status_code in RETRYABLE_STATUS_CODES and attempt < config.MAX_RETRIES:
                 retry_after = response.headers.get("Retry-After")
                 delay = (
-                    float(retry_after)
+                    min(float(retry_after), 60.0)
                     if retry_after and retry_after.isdigit()
                     else config.RETRY_BACKOFF_SECONDS * (2**attempt)
                 )

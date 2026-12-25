@@ -2,10 +2,13 @@
 
 from __future__ import annotations
 
+import argparse
 import json
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
+
+import requests
 
 from polypulse import config, http_client
 
@@ -28,8 +31,13 @@ def fetch_orderbook(token_id: str, session=None) -> dict[str, Any]:
     return http_client.get_json(BOOK_URL, params={"token_id": token_id}, session=session)
 
 
-def summarize_quote(market_id: str, token_id: str, book: dict[str, Any]) -> dict[str, Any]:
-    """Extract best bid/ask, midpoint, spread, and top-level USD depth."""
+def summarize_quote(
+    market_id: str,
+    token_id: str,
+    outcome_label: str,
+    book: dict[str, Any],
+) -> dict[str, Any]:
+    """Extract best bid/ask, midpoint, spread, and total visible USD book depth."""
     bids = book.get("bids") or []
     asks = book.get("asks") or []
 
@@ -45,6 +53,7 @@ def summarize_quote(market_id: str, token_id: str, book: dict[str, Any]) -> dict
     return {
         "market_id": str(market_id),
         "token_id": token_id,
+        "outcome_label": outcome_label,
         "snapshot_ts": datetime.now(timezone.utc).isoformat(),
         "best_bid": best_bid,
         "best_ask": best_ask,
@@ -65,30 +74,43 @@ def _latest_active_file() -> Path:
 
 
 def main() -> None:
+    parser = argparse.ArgumentParser(description="Fetch live CLOB order-book quotes.")
+    parser.add_argument("--limit", type=int, default=10, help="Number of markets (default: 10).")
+    args = parser.parse_args()
+
     markets = json.loads(_latest_active_file().read_text(encoding="utf-8"))
     quotes: list[dict[str, Any]] = []
+    skipped = 0
 
     session = http_client.build_session()
     try:
-        for market in markets[:10]:
+        for market in markets[: args.limit]:
             token_ids = parse_json_list(market.get("clobTokenIds"))
+            outcomes = parse_json_list(market.get("outcomes"))
             if not token_ids:
                 continue
-            yes_token = token_ids[0]
-            book = fetch_orderbook(yes_token, session=session)
-            quotes.append(summarize_quote(market["id"], yes_token, book))
+            token_id = token_ids[0]
+            outcome_label = outcomes[0] if outcomes else "unknown"
+            try:
+                book = fetch_orderbook(token_id, session=session)
+            except requests.RequestException as exc:
+                print(f"  [skip] market={market.get('id')} ({exc})")
+                skipped += 1
+                continue
+            quotes.append(summarize_quote(market["id"], token_id, outcome_label, book))
     finally:
         session.close()
 
+    config.ensure_directories()
     timestamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
     out_path = config.RAW_DATA_DIR / f"quotes_{timestamp}.json"
     out_path.write_text(json.dumps(quotes, indent=2), encoding="utf-8")
 
-    print(f"Saved {len(quotes)} quotes -> {out_path}")
+    print(f"Saved {len(quotes)} quotes (skipped {skipped}) -> {out_path}")
     for q in quotes[:3]:
         print(
-            f"  market={q['market_id']} | bid={q['best_bid']} ask={q['best_ask']} "
-            f"| spread={q['spread']} | bid_depth=${q['bid_depth_usd']:,.0f}"
+            f"  market={q['market_id']} [{q['outcome_label']}] | bid={q['best_bid']} "
+            f"ask={q['best_ask']} | spread={q['spread']} | bid_depth=${q['bid_depth_usd']:,.0f}"
         )
 
 
