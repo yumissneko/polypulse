@@ -1,0 +1,97 @@
+{
+  "built_at_utc": "2026-12-28T07:34:17.949711+00:00",
+  "duckdb_path": "polypulse.duckdb",
+  "table_counts": {
+    "dim_categories": 6,
+    "dim_events": 349,
+    "dim_markets": 1000,
+    "fct_quotes": 100,
+    "fct_price_history": 127375,
+    "fct_resolved_outcomes": 600
+  },
+  "category_summary": [
+    {
+      "category": "politics",
+      "market_count": 389,
+      "active_count": 222.0,
+      "resolved_count": 167.0,
+      "total_volume_usd": 14677370553.28
+    },
+    {
+      "category": "sports",
+      "market_count": 268,
+      "active_count": 65.0,
+      "resolved_count": 203.0,
+      "total_volume_usd": 11193985726.13
+    },
+    {
+      "category": "finance",
+      "market_count": 119,
+      "active_count": 25.0,
+      "resolved_count": 94.0,
+      "total_volume_usd": 4522099804.91
+    },
+    {
+      "category": "news",
+      "market_count": 173,
+      "active_count": 54.0,
+      "resolved_count": 119.0,
+      "total_volume_usd": 4098311127.43
+    },
+    {
+      "category": "crypto",
+      "market_count": 41,
+      "active_count": 26.0,
+      "resolved_count": 15.0,
+      "total_volume_usd": 833176232.94
+    },
+    {
+      "category": "tech",
+      "market_count": 10,
+      "active_count": 8.0,
+      "resolved_count": 2.0,
+      "total_volume_usd": 167621310.13
+    }
+  ],
+  "null_profile": {
+    "markets_missing_price_0": 0,
+    "markets_missing_end_ts": 8,
+    "markets_non_binary": 0,
+    "quotes_one_sided": 5
+  },
+  "quality_checks": [
+    {
+      "check_name": "duplicate_market_ids",
+      "failing_rows": 0
+    },
+    {
+      "check_name": "negative_volumes",
+      "failing_rows": 0
+    },
+    {
+      "check_name": "market_prices_out_of_bounds",
+      "failing_rows": 0
+    },
+    {
+      "check_name": "history_prices_out_of_bounds",
+      "failing_rows": 0
+    },
+    {
+      "check_name": "duplicate_history_keys",
+      "failing_rows": 0
+    },
+    {
+      "check_name": "negative_quote_spreads",
+      "failing_rows": 0
+    },
+    {
+      "check_name": "invalid_resolved_outcomes",
+      "failing_rows": 0
+    },
+    {
+      "check_name": "missing_market_questions",
+      "failing_rows": 0
+    }
+  ],
+  "all_checks_passed": true
+}

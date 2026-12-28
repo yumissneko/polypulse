@@ -1,0 +1,295 @@
+{
+  "overlays": [
+    {
+      "market_id": "1144471",
+      "question": "Will Satoshi move any Bitcoin in 2026?",
+      "ticker": "BTC-USD",
+      "ticker_label": "Bitcoin (BTC-USD)",
+      "n_hours": 720,
+      "peak_lag": {
+        "lag_hours": -10,
+        "corr": -0.1395,
+        "n_obs": 709
+      },
+      "lags": [
+        {
+          "lag_hours": -12,
+          "corr": 0.003,
+          "n_obs": 707
+        },
+        {
+          "lag_hours": -11,
+          "corr": -0.0069,
+          "n_obs": 708
+        },
+        {
+          "lag_hours": -10,
+          "corr": -0.1395,
+          "n_obs": 709
+        },
+        {
+          "lag_hours": -9,
+          "corr": 0.0534,
+          "n_obs": 710
+        },
+        {
+          "lag_hours": -8,
+          "corr": -0.0308,
+          "n_obs": 711
+        },
+        {
+          "lag_hours": -7,
+          "corr": -0.0449,
+          "n_obs": 712
+        },
+        {
+          "lag_hours": -6,
+          "corr": -0.0174,
+          "n_obs": 713
+        },
+        {
+          "lag_hours": -5,
+          "corr": 0.0378,
+          "n_obs": 714
+        },
+        {
+          "lag_hours": -4,
+          "corr": 0.0408,
+          "n_obs": 715
+        },
+        {
+          "lag_hours": -3,
+          "corr": -0.033,
+          "n_obs": 716
+        },
+        {
+          "lag_hours": -2,
+          "corr": 0.0337,
+          "n_obs": 717
+        },
+        {
+          "lag_hours": -1,
+          "corr": -0.059,
+          "n_obs": 718
+        },
+        {
+          "lag_hours": 0,
+          "corr": -0.1197,
+          "n_obs": 719
+        },
+        {
+          "lag_hours": 1,
+          "corr": -0.0321,
+          "n_obs": 718
+        },
+        {
+          "lag_hours": 2,
+          "corr": 0.0354,
+          "n_obs": 717
+        },
+        {
+          "lag_hours": 3,
+          "corr": 0.0317,
+          "n_obs": 716
+        },
+        {
+          "lag_hours": 4,
+          "corr": 0.0072,
+          "n_obs": 715
+        },
+        {
+          "lag_hours": 5,
+          "corr": -0.0266,
+          "n_obs": 714
+        },
+        {
+          "lag_hours": 6,
+          "corr": 0.0335,
+          "n_obs": 713
+        },
+        {
+          "lag_hours": 7,
+          "corr": -0.1126,
+          "n_obs": 712
+        },
+        {
+          "lag_hours": 8,
+          "corr": 0.1055,
+          "n_obs": 711
+        },
+        {
+          "lag_hours": 9,
+          "corr": -0.0626,
+          "n_obs": 710
+        },
+        {
+          "lag_hours": 10,
+          "corr": -0.1262,
+          "n_obs": 709
+        },
+        {
+          "lag_hours": 11,
+          "corr": 0.0164,
+          "n_obs": 708
+        },
+        {
+          "lag_hours": 12,
+          "corr": -0.1237,
+          "n_obs": 707
+        }
+      ]
+    },
+    {
+      "market_id": "701554",
+      "question": "Will Ethereum dip to $800 by December 31, 2026?",
+      "ticker": "ETH-USD",
+      "ticker_label": "Ethereum (ETH-USD)",
+      "n_hours": 720,
+      "peak_lag": {
+        "lag_hours": 1,
+        "corr": -0.4699,
+        "n_obs": 718
+      },
+      "lags": [
+        {
+          "lag_hours": -12,
+          "corr": 0.0098,
+          "n_obs": 707
+        },
+        {
+          "lag_hours": -11,
+          "corr": -0.0069,
+          "n_obs": 708
+        },
+        {
+          "lag_hours": -10,
+          "corr": 0.0123,
+          "n_obs": 709
+        },
+        {
+          "lag_hours": -9,
+          "corr": -0.0487,
+          "n_obs": 710
+        },
+        {
+          "lag_hours": -8,
+          "corr": 0.0412,
+          "n_obs": 711
+        },
+        {
+          "lag_hours": -7,
+          "corr": -0.0553,
+          "n_obs": 712
+        },
+        {
+          "lag_hours": -6,
+          "corr": -0.0423,
+          "n_obs": 713
+        },
+        {
+          "lag_hours": -5,
+          "corr": 0.0706,
+          "n_obs": 714
+        },
+        {
+          "lag_hours": -4,
+          "corr": 0.15,
+          "n_obs": 715
+        },
+        {
+          "lag_hours": -3,
+          "corr": 0.0001,
+          "n_obs": 716
+        },
+        {
+          "lag_hours": -2,
+          "corr": -0.0583,
+          "n_obs": 717
+        },
+        {
+          "lag_hours": -1,
+          "corr": 0.0394,
+          "n_obs": 718
+        },
+        {
+          "lag_hours": 0,
+          "corr": -0.1688,
+          "n_obs": 719
+        },
+        {
+          "lag_hours": 1,
+          "corr": -0.4699,
+          "n_obs": 718
+        },
+        {
+          "lag_hours": 2,
+          "corr": 0.0589,
+          "n_obs": 717
+        },
+        {
+          "lag_hours": 3,
+          "corr": -0.0434,
+          "n_obs": 716
+        },
+        {
+          "lag_hours": 4,
+          "corr": -0.1223,
+          "n_obs": 715
+        },
+        {
+          "lag_hours": 5,
+          "corr": 0.0983,
+          "n_obs": 714
+        },
+        {
+          "lag_hours": 6,
+          "corr": 0.0303,
+          "n_obs": 713
+        },
+        {
+          "lag_hours": 7,
+          "corr": -0.0349,
+          "n_obs": 712
+        },
+        {
+          "lag_hours": 8,
+          "corr": 0.0132,
+          "n_obs": 711
+        },
+        {
+          "lag_hours": 9,
+          "corr": 0.1091,
+          "n_obs": 710
+        },
+        {
+          "lag_hours": 10,
+          "corr": -0.0166,
+          "n_obs": 709
+        },
+        {
+          "lag_hours": 11,
+          "corr": -0.0211,
+          "n_obs": 708
+        },
+        {
+          "lag_hours": 12,
+          "corr": -0.0083,
+          "n_obs": 707
+        }
+      ]
+    }
+  ],
+  "backtest": {
+    "status": "ok",
+    "strategy": "Fade longshots (YES <= 15% at 7d to resolution)",
+    "spread_assumption": 0.02,
+    "train_n": 90,
+    "test_n": 61,
+    "test_trades": 52,
+    "train_longshot_bias": 0.0049,
+    "test_win_rate": 0.9423,
+    "avg_gross_edge_per_share": -0.0411,
+    "avg_net_edge_per_share": -0.0458,
+    "survives_spread": false
+  }
+}

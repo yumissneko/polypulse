@@ -1,0 +1,75 @@
+{
+  "total_shocks": 830,
+  "active_shocks": 147,
+  "resolved_shocks": 683,
+  "shocks_by_category": {
+    "politics": 193,
+    "crypto": 184,
+    "news": 178,
+    "finance": 154,
+    "sports": 73,
+    "tech": 48
+  },
+  "event_study": [
+    {
+      "offset_hours": 1,
+      "n_events": 146,
+      "mean_signed_move": 0.00174,
+      "std_signed_move": 0.05301,
+      "reversion_rate": 0.5411,
+      "ci_low": -0.00686,
+      "ci_high": 0.01034,
+      "interpretation": "flat"
+    },
+    {
+      "offset_hours": 6,
+      "n_events": 796,
+      "mean_signed_move": -0.01168,
+      "std_signed_move": 0.07781,
+      "reversion_rate": 0.5678,
+      "ci_low": -0.01708,
+      "ci_high": -0.00627,
+      "interpretation": "mean_reversion"
+    },
+    {
+      "offset_hours": 12,
+      "n_events": 795,
+      "mean_signed_move": -0.01181,
+      "std_signed_move": 0.07993,
+      "reversion_rate": 0.5698,
+      "ci_low": -0.01737,
+      "ci_high": -0.00625,
+      "interpretation": "mean_reversion"
+    },
+    {
+      "offset_hours": 24,
+      "n_events": 780,
+      "mean_signed_move": -0.01455,
+      "std_signed_move": 0.10562,
+      "reversion_rate": 0.5731,
+      "ci_low": -0.02196,
+      "ci_high": -0.00713,
+      "interpretation": "mean_reversion"
+    },
+    {
+      "offset_hours": 48,
+      "n_events": 774,
+      "mean_signed_move": -0.01265,
+      "std_signed_move": 0.1158,
+      "reversion_rate": 0.5465,
+      "ci_low": -0.02081,
+      "ci_high": -0.0045,
+      "interpretation": "mean_reversion"
+    },
+    {
+      "offset_hours": 72,
+      "n_events": 769,
+      "mean_signed_move": -0.01255,
+      "std_signed_move": 0.13527,
+      "reversion_rate": 0.5332,
+      "ci_low": -0.02211,
+      "ci_high": -0.00298,
+      "interpretation": "mean_reversion"
+    }
+  ]
+}

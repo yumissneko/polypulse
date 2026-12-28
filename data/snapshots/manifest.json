@@ -1,0 +1,84 @@
+{
+  "updated_at_utc": "2026-12-28T07:34:37.063530+00:00",
+  "files": [
+    {
+      "filename": "markets.parquet",
+      "rows": 1000,
+      "columns": [
+        "market_id",
+        "condition_id",
+        "event_id",
+        "event_title",
+        "slug",
+        "question",
+        "category",
+        "active",
+        "closed",
+        "archived",
+        "is_binary",
+        "outcome_0",
+        "outcome_1",
+        "token_0",
+        "token_1",
+        "price_0",
+        "price_1",
+        "resolved_outcome",
+        "volume_usd",
+        "volume_24h_usd",
+        "liquidity_usd",
+        "best_bid",
+        "best_ask",
+        "spread",
+        "start_date",
+        "end_date",
+        "closed_time",
+        "snapshot_ts"
+      ],
+      "bytes": 203133,
+      "sha256": "af8325b0338d014d9725c26ded445f815174547a55bcf1e0adf43f5f4fc14ca9"
+    },
+    {
+      "filename": "quotes.parquet",
+      "rows": 100,
+      "columns": [
+        "market_id",
+        "token_id",
+        "outcome_label",
+        "snapshot_ts",
+        "best_bid",
+        "best_ask",
+        "midpoint",
+        "spread",
+        "bid_depth_usd",
+        "ask_depth_usd",
+        "bid_levels",
+        "ask_levels",
+        "snapshot_date"
+      ],
+      "bytes": 16902,
+      "sha256": "9b209458c018d9b9e17fb7ccc899b9b64cd252986dadacfa65ec3f5768859955"
+    },
+    {
+      "filename": "price_history.parquet",
+      "rows": 127375,
+      "columns": [
+        "market_id",
+        "token_id",
+        "source",
+        "timestamp_unix",
+        "price",
+        "resolution_seconds"
+      ],
+      "bytes": 182701,
+      "sha256": "784ade1a3529fe9203896c159fb1e186984132e4dffb3500880588c0271d0793"
+    }
+  ],
+  "categories": {
+    "politics": 389,
+    "sports": 268,
+    "news": 173,
+    "finance": 119,
+    "crypto": 41,
+    "tech": 10
+  }
+}

@@ -1,0 +1,417 @@
+{
+  "updated_at_utc": "2026-12-28T07:34:22.139090+00:00",
+  "items": [
+    {
+      "shock_id": "2431412_1797364800",
+      "market_id": "2431412",
+      "question": "Will Google have the best AI model at the end of December 2026?",
+      "category": "tech",
+      "source": "active",
+      "timestamp_utc": "2026-12-15T20:00:00+00:00",
+      "price_before": 0.895,
+      "price_after": 0.29,
+      "delta_pp": -60.5,
+      "volume_usd": 2052693.48,
+      "liquidity_usd": 17669.46,
+      "driver_tag": "NEWS_CATALYST",
+      "explanation": "Repriced down 60.5 pp alongside active news coverage (3 recent headline(s) matched).",
+      "narrator": "rule_based",
+      "search_query": "Google best model",
+      "headlines": [
+        {
+          "title": "Gemini 4 Models Compared: Which One Do You Get? - Fello AI",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pRU9OQXBqbnlKQUFZRGt1cW1Jb1hTT1pHOGZJLXVGWnZsbTlZYmRNYkVCUlFqU0x4bmpUeVJ1U0FfR1VZY0ctWUNCT3pBaWpFVmtwY1dHUWY?oc=5",
+          "published": "Fri, 25 Dec 2026 08:00:00 GMT"
+        },
+        {
+          "title": "I still can't use Google's best Gemini model on my $20 AI Pro plan - Android Police",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQd3NuYjk4c1gzakFBdlIzT1NKa0ltN3lsYUV0QmpqRUo5anlqeE9LcEdFTjI5WUJqWlNYc21WQ1AzNFY5Nk5sX3Q5bzJFVVdkMXo1YjJfSURod1ZObkVFMnRmV1VIdHF6S09MbDhadF9jbDM3TUNHdW9hWEFJMk8xT2JUTkZKWHg5WjQ2Uld3?oc=5",
+          "published": "Mon, 23 Nov 2026 08:00:00 GMT"
+        },
+        {
+          "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds - The Decoder",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVldjaWJRWXY3LXl1TFIzak1XSnZDcmRkTWhRczg2cUp4OXJvWVlEZk9zY3MxcmpUVUZIWGFIRzZWQ1ZJMGlocldNbW8yYm0tc0tyOE9yUW1FSldlUzNMdVg1WEtSWjlHdUtzY0pqUkQ2RzZ4MkZqQm5HUktMQkt5S1FDR3VraE1yQkNUVmNmSnhZWWNCNm83Q0hEUHRrV0lHR0tUWGF2M1VkUmV4MG1oNXpwNFZ0R05uU0tWcFoxekk?oc=5",
+          "published": "Fri, 25 Dec 2026 08:00:10 GMT"
+        }
+      ]
+    },
+    {
+      "shock_id": "2431414_1797364800",
+      "market_id": "2431414",
+      "question": "Will OpenAI have the best AI model at the end of December 2026?",
+      "category": "tech",
+      "source": "active",
+      "timestamp_utc": "2026-12-15T20:00:00+00:00",
+      "price_before": 0.031,
+      "price_after": 0.615,
+      "delta_pp": 58.4,
+      "volume_usd": 1547203.85,
+      "liquidity_usd": 18011.13,
+      "driver_tag": "NEWS_CATALYST",
+      "explanation": "Repriced up 58.4 pp alongside active news coverage (3 recent headline(s) matched).",
+      "narrator": "rule_based",
+      "search_query": "OpenAI best model",
+      "headlines": [
+        {
+          "title": "OpenAI resumes testing AI model whose agents created 'daughter,' held wedding - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSE9yS0Q3RlF6TzFzbnBOMEZGMWhSYXgxeTVEYjMyMUdQUDVOUnN6elc0ejJSRjJ5RE01VXRlTjRtbFR2TVF5QzNRbm9lWjg3MG4xRDB4cm5Jb09qT2h3UzRlUkJtTFo2alJqYjNCdDFnTHpxWUtIVkJ4LWZjT2I1UEFhTzh4V0t0a0IxWFNRTml3emRodW9qMTNxQ25ETUl2TjJPYjcwY3pybVBQTTlfbmJJQXRNSzdQNlZHQ3JyZ1FGQmtCVlJnSXppREt1VFk?oc=5",
+          "published": "Thu, 24 Dec 2026 15:54:32 GMT"
+        },
+        {
+          "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak - OpenAI",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHQktmdDhocEszSDlCc0tFUXZ5R3RlOHF6X0dKamVDTjhnbzBmUGZJb1ZFSHI5TGZ2S0pibUZNSEVmclFLSDI0dDBuUEpDSjdkNlVMSHJaUnFUazZHTkk1Ng?oc=5",
+          "published": "Mon, 21 Dec 2026 20:37:25 GMT"
+        },
+        {
+          "title": "Best of 2026: SpaceXAI\u2019s Grok 4.5 Undercuts Anthropic and OpenAI on Coding Agent Pricing - DevOps.com",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcFBYZEZhQW11bUNtTlVUbUowRVFrSUdjYkFhX2huNVRxOUI0YnMybXVza0RVMlc2ZWZPZTFFcnFrWXFUWXdKcFVZYURWdHhOZ3dlTjN6Wl9hVDN0UWJyX2wwR3RxZFY1bUE0MW5lbHFiOFlucE9CNDV1YUo4bDdUQi16ZW11ODVZdFZIUmFkeGJ2Um14cUFNbXVXM3h2OUpXeHFnbGhrZTE?oc=5",
+          "published": "Sun, 27 Dec 2026 20:18:38 GMT"
+        }
+      ]
+    },
+    {
+      "shock_id": "1107582_1798290000",
+      "market_id": "1107582",
+      "question": "US strike on Cuba by December 31?",
+      "category": "news",
+      "source": "active",
+      "timestamp_utc": "2026-12-26T13:00:00+00:00",
+      "price_before": 0.17,
+      "price_after": 0.413,
+      "delta_pp": 24.3,
+      "volume_usd": 8873442.07,
+      "liquidity_usd": 149789.25,
+      "driver_tag": "NEWS_CATALYST",
+      "explanation": "Repriced up 24.3 pp alongside active news coverage (3 recent headline(s) matched).",
+      "narrator": "rule_based",
+      "search_query": "strike Cuba",
+      "headlines": [
+        {
+          "title": "US launches strike on Cuba, Trump says - CNN",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Za2FGLUxJOXdreTdXZy0xRlA4SUpybjdDMmNtSGFSaHgxX1J4dHBuYjBsTGZkZE44dFJjNUFld01ST2pvMXN5TVE0S21KMHZBYUxRdDJRa25xeXp5eEJzbjJFWGlTT1hPYXozNlJDeHRWZw?oc=5",
+          "published": "Mon, 28 Dec 2026 07:15:38 GMT"
+        },
+        {
+          "title": "Cuba Is Bracing for Possible U.S. Strike With Air-Raid Sirens and School Drills - WSJ",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOUw3MHlqdV9EUmZUS1VHWk9NX3VnZ2kyeWR1aTJtSTBoZW1aLTJQVWZVdHpWZ1ZBZnY4SUhNak1qRXB6dGpXZWdLRF9jbUgtMXBmYW9HVE90TUx6S3JzZGxQMFcyeTlQS1B4bnMxT0hFZC1ET0tvV0F1Tkc0YXdMWHFwYkJCLXlSRm01NGFpeWNhY1IyQ0FhaDR3OWJtaGxFWEx2TDgtRnowbVFMdHdSdlNSSEhSbXdoQUZqRk5MRQ?oc=5",
+          "published": "Fri, 25 Dec 2026 01:00:00 GMT"
+        },
+        {
+          "title": "Air Force tankers land in Florida as Trump weighs military action against Cuba - Miami Herald",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTkp3eWl4bC1nYXA3Q2NFcGo4b3hQMjNYOUg0MnlidDZZZFlQOFZwckNzV2hkenhjU05obkVjZUNMVjBVWUR6NmVVaG1ydWVYemRla1NnRDFabk9xeVg2RFBPdklucWIyQV9KRm51WWFwZmtiNGtCLTgyZ3c3V2s5ODdnVkZ2bHM4Q0owMVN6LTfSAZABQVVfeXFMUDRsQnZQTFNvS2oyM0dmWmFGdUhDUEoya1FXdC1ybXhmZFB4ZFZwd25SaDRMQ0VzZmRVN2NNUDRXd1NHbGxnVHdvbnVua3IxcWVXSEVTV1hvTFF2cUl5SzBwbjdRMTNIVmpoTWpRUG1tVklhVDJlb0s4YjA1OUp0OWlYN3BsajV6bGtUNHRUcVlR?oc=5",
+          "published": "Sat, 26 Dec 2026 15:46:07 GMT"
+        }
+      ]
+    },
+    {
+      "shock_id": "1117222_1798237800",
+      "market_id": "1117222",
+      "question": "Miguel D\u00edaz-Canel out as leader of Cuba by December 31?",
+      "category": "news",
+      "source": "active",
+      "timestamp_utc": "2026-12-25T22:30:00+00:00",
+      "price_before": 0.075,
+      "price_after": 0.2195,
+      "delta_pp": 14.45,
+      "volume_usd": 1534969.21,
+      "liquidity_usd": 87690.71,
+      "driver_tag": "NEWS_CATALYST",
+      "explanation": "Repriced up 14.5 pp alongside active news coverage (3 recent headline(s) matched).",
+      "narrator": "rule_based",
+      "search_query": "Miguel az-Canel out leader Cuba",
+      "headlines": [
+        {
+          "title": "D\u00edaz-Canel says Cuba will not surrender to possible US military aggression - Yahoo News Singapore",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5INEZEaVl2UVllMGExNm5qQ2dqaXkxemZ2dDZ2Z0xEMjN5YjZaVWpPeExsRU5FY3lfd2pBMTVCTjRjM090MkZRMXBpLXlGaUZKaEhfbW1UM1kwRzcxNGZPRGo4UnZ2bW1pWTM0cjdn?oc=5",
+          "published": "Sun, 27 Dec 2026 15:10:04 GMT"
+        },
+        {
+          "title": "U.S. Escalates Pressure on Cuban Leadership: Accept Exile or Risk Invasion - The New York Times",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOa0hJRU9iWXRJUmkza0pVbXVkSENaWW0wWmlJcHFTal9wMWRUZXprcmVybGNCbTBOeG1heFpZbS1keGZwQk13cXFuM2RJWDYxamd5cm1ERjdlR0tkRmZiUk82Ry1xM1U1OHphVnlMTWZ6elhZMEd3Q3drN0xVeTlpM0Zn?oc=5",
+          "published": "Fri, 11 Dec 2026 08:00:00 GMT"
+        },
+        {
+          "title": "Fears grow US will launch strikes on Cuba as military carries out training exercises - The Independent",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeDMwRHRjcjZXdUtHM2pUM0dLcEcyM1lhTEZabDBlRTZPQ0FnSmdCZVFnZkVMeTJzbXNLV0t2YmRJOXJYekJPeFB2SEtKZVQ4Vlpad3JKaDBzenhhSS1jamFCdHR3NEFTRzFLejRtLTlHc2diNzc4VWZKVWhQdEJMblhELU9ZM3dHQldhU2g0R2RTSW5jQy1jekNHWlA?oc=5",
+          "published": "Tue, 22 Dec 2026 14:10:00 GMT"
+        }
+      ]
+    },
+    {
+      "shock_id": "1339768_1796425200",
+      "market_id": "1339768",
+      "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+      "category": "crypto",
+      "source": "active",
+      "timestamp_utc": "2026-12-04T23:00:00+00:00",
+      "price_before": 0.372,
+      "price_after": 0.5105,
+      "delta_pp": 13.85,
+      "volume_usd": 9178465.3,
+      "liquidity_usd": 95531.9,
+      "driver_tag": "CROSS_MARKET_MOVE",
+      "explanation": "Probability repriced +13.8 pp in a crypto market; verify concurrent spot-price momentum in the overlay tab.",
+      "narrator": "rule_based",
+      "search_query": "Bitcoin dip $40 000",
+      "headlines": [
+        {
+          "title": "Peter Schiff Eyes $19,000 Bitcoin as Polymarket Puts 63.9% Odds on $40,000 Dip - PrimeXBT",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOGE2MU9LX0NaOXBKRV8za1BHdWVaUF80Qk5VS0ZXZ0hsVmo4dGduOHdWam1ONHd6Z0FQamFsQWVQdG1KdDdxS0VQZDZiVzI1STJFZWZwaXR1Y2ViU0JidGVHaWR5cDlyTlltcnhSNTQzN2VWZVk0ZXV5ZnVZNG9nNVF0VE9QdXNsaDg1M20tbVVlNUdNdmtBXzF2WFB6SkxKaWc?oc=5",
+          "published": "Sat, 05 Dec 2026 08:00:00 GMT"
+        },
+        {
+          "title": "Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend' - Decrypt",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQV1RGSm1GWWpacHZVd1pJRWppb3dfeFRiX3hFSWgxcmdrQi1IRnN3aEJGMmhKQV9NM3BSTmctOTgzLUN0djg0SkFIZ3NPMURkT1JWQW9TLXItcWpDeFNlOHJBSTN4SVdHZVhiQmZUNUc4NTFielc2NnJLQ24wN0lpM0tKYnZOMFNRNGx2blJXUXBwZlZSb0FzZTVBNXY?oc=5",
+          "published": "Fri, 18 Dec 2026 08:00:00 GMT"
+        },
+        {
+          "title": "Bitcoin Option Traders Bet on Dip Below $40K -- Market Talk - Moomoo",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWFlCVjVJVlcyMXpIb0c4VlBxdUYzbEZHc1E5bkNpZmZPVmRVWmdWUzFtaG82eTVTeDB1TEFzeV9sT3ZrZjdFMmtvSGdlYTAyYUdQWm44T3ZvRjhYa0xsc1dhcWo0RmJSSkZXME12WnhxTWg3TS14SC1TT0ptUEE3dURLLTBwT3FXdVVMVkdCS3E3UjhlaTN1M3RvWWxiY3Yt?oc=5",
+          "published": "Mon, 07 Dec 2026 08:00:00 GMT"
+        }
+      ]
+    },
+    {
+      "shock_id": "3215013_1796844600",
+      "market_id": "3215013",
+      "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+      "category": "finance",
+      "source": "active",
+      "timestamp_utc": "2026-12-09T19:30:00+00:00",
+      "price_before": 0.565,
+      "price_after": 0.695,
+      "delta_pp": 13.0,
+      "volume_usd": 7574507.69,
+      "liquidity_usd": 1016839.96,
+      "driver_tag": "CROSS_MARKET_MOVE",
+      "explanation": "Probability repriced +13.0 pp in a finance market; verify concurrent spot-price momentum in the overlay tab.",
+      "narrator": "rule_based",
+      "search_query": "Fed increase interest rates bps",
+      "headlines": [
+        {
+          "title": "We all know the Fed will raise interest rates 25 bps, says Harris Financial's Jamie Cox - CNBC",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcWF1QW1RZnhnem1zYXNTOFh5SHNBbFJOVjI4OFJncFBDZlVOd2poek1pY3o3QUwzM3k5eG8zeEFEd01fRC0xQXRDRWxfRGpNSHpxd2R4NGVleXdkQ1F3bWRqbUtrR0I2ZTR5VFdqMlFxa0dtb2o1eXNlUVpQazJXYmk5RDhGRVFaZGVEeGVqMFM0aExWbEZjYUU1VFRLT3pCMk1Tb3Rpb18xSzlRZVA4bXhNcHZzdDhvcGJWbS00T1pDS0RzMXI4?oc=5",
+          "published": "Wed, 09 Dec 2026 08:00:00 GMT"
+        },
+        {
+          "title": "Watch Fed Rejects Trump and Raises Interest Rates by 25 Bps - Bloomberg.com",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPb2Z0ZjFZOWhmT3pnTzFQLWpyMlN3bGd2YWxxS0RiNEJMU2hpSWEzbFR4dldTNGw3V3RrbkV3NlI2cUtNemUtdlMyV0wzTjh6dHEtNnNVbUpoYjNuRkF4UnJYOWdkNVpxaGFTbTdiRnlkaW1NOUIwUHYtR3l1bDZwd2tpV3VwamhYYnFnV2pzWEktYXJFVFpQdXl5SjNGRU9HTjhvWkhZbUVqZ1Ra?oc=5",
+          "published": "Wed, 09 Dec 2026 08:00:00 GMT"
+        },
+        {
+          "title": "Fed raises interest rates by 25 basis points, expects at least two more hikes next year - CoinDesk",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNEo4bHY4QWJ2X2NsMTJUM20zR1JvTkZJcGdyM3duRmMyRlJLX0JJZmMwY1ZqYnlQQnV5RDJTdVFibFZFb0FlN2lkQ19pSUFYWFZqNnRWbmJaM0ViX0dQTVVpWHpmb2FlQjdxcXZ3SnZ3MVlXV3NQX1ZRRVJiZWF5dUtYQkM5YUU4WTZ5dDUtX0Q3WFNGV2lfMDByUWdWaU80VFdLMUhXazk2cFNxdVZv?oc=5",
+          "published": "Wed, 09 Dec 2026 08:00:00 GMT"
+        }
+      ]
+    },
+    {
+      "shock_id": "3215012_1796844600",
+      "market_id": "3215012",
+      "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+      "category": "finance",
+      "source": "active",
+      "timestamp_utc": "2026-12-09T19:30:00+00:00",
+      "price_before": 0.405,
+      "price_after": 0.285,
+      "delta_pp": -12.0,
+      "volume_usd": 6079410.43,
+      "liquidity_usd": 827676.22,
+      "driver_tag": "CROSS_MARKET_MOVE",
+      "explanation": "Probability repriced -12.0 pp in a finance market; verify concurrent spot-price momentum in the overlay tab.",
+      "narrator": "rule_based",
+      "search_query": "there change Fed interest rates",
+      "headlines": [
+        {
+          "title": "Gold drops 1% as Fed rate-hike bets, firm dollar weigh - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYkdWMmhTeWFpN0YyUVVyTVBZd1BZbUhSVGxRNUVaN0pHemVLQ1JjY1FpamZCTVVLd2FDZkxMYWpVeU43QVFGSlJJQXhZc0NVdHZiZGFUNi1Vck4yd3ZCVWFyQlVQRGJXa0pFQmt2YUI2X3ktQXFodnpydDZtcWhIMnZUV20wRzE0MF8zTHprMFFQMkJuY2hGQ2dodw?oc=5",
+          "published": "Mon, 28 Dec 2026 06:06:19 GMT"
+        },
+        {
+          "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates - CNBC",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5QRUViWUEzVTJnVnZJbFVTOVJ3RFVYRkJENEFWNDcwMjBUT3VMN1h0NUl1QWo5MExEcDg1T1VWenVQcndoMk5kNjdhVEtfUFZLN0ZBWG10Y1RVWFRWd2tINzlZbVRJVDFoZV9MYmtzblZHcmlvV1BB0gF8QVVfeXFMTTZjQWJxVmN5X0U3cXduNFJRbE5QQ2F6X1BXcVdEVWR4YVlsQzlVUld3dENJY2EzN2xQSVpwU0cwUzdyYlo2Wjhpc2VrVHBVZ2pjYUw4TWlXM3JONV9yQkVJaHVkNEhRNl9uVmFzQ3RFc0I3NXdhS3RyTU9YYg?oc=5",
+          "published": "Mon, 28 Dec 2026 02:28:00 GMT"
+        },
+        {
+          "title": "Some homeowners could see mortgage payments jump $1,000 a month in 2027 - Scripps News",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQM2hnTXJDWVc1clBKbHl1UXRVd3pzb05rc0xJeURUNVJtVjZxRzlVbkVpOEVqcVhLaDM5YlF6U3paV2thVHRBekFzVjlnOHZDTkVJcVNYV181SWwtYzFta2FmblY1Rk1pVV95NnVEZ2NqaDBtN1BGTnVGNFRkZ1ZLcTZXN1M5VEJBZ2RVQUxPNGxOeGpHVHNWOGkyeHhxTUZvbnhOcjdERnM4NG1HeU1hNF9ELXQ?oc=5",
+          "published": "Sat, 26 Dec 2026 17:12:34 GMT"
+        }
+      ]
+    },
+    {
+      "shock_id": "1144471_1796468400",
+      "market_id": "1144471",
+      "question": "Will Satoshi move any Bitcoin in 2026?",
+      "category": "crypto",
+      "source": "active",
+      "timestamp_utc": "2026-12-05T11:00:00+00:00",
+      "price_before": 0.07,
+      "price_after": 0.173,
+      "delta_pp": 10.3,
+      "volume_usd": 24717006.12,
+      "liquidity_usd": 241679.62,
+      "driver_tag": "CROSS_MARKET_MOVE",
+      "explanation": "Probability repriced +10.3 pp in a crypto market; verify concurrent spot-price momentum in the overlay tab.",
+      "narrator": "rule_based",
+      "search_query": "Satoshi move any Bitcoin",
+      "headlines": [
+        {
+          "title": "Satoshi Nakamoto Mystery Suddenly Deepens As Bitcoin Price Braces For Massive 2027 \u2018Shock\u2019 - Forbes",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMFQyT1hLNG05UEU4dU1SdDlSYkluNnd5TFNFaW92akF0WDRoeWhkVW5GbTNDZE1vUjQxeE5wY0VxWFEyRWJoS05Lc2ktamllNDM0ZnNiRy03cWotZE1Fbm1faEE2NF9ETFNDeWNEeHN6ejZXZVVLSmpsLS1XY05qanVhdFhZYkdtNEVYUDJxeGJHWGhnMHNLMzB5ZXpkRnoxMG45Um10YTREYlJKOHhNdmZIcjRNejZEMFpYUWNLUUFjYzVFeFluTUpmdVQ4RzB1YUljUGJRN2RxUjVJ?oc=5",
+          "published": "Sun, 27 Dec 2026 12:35:00 GMT"
+        },
+        {
+          "title": "Bitcoin\u2019s Worst Nightmare: Satoshi\u2019s Return and a $52 Billion Paradox - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVC1vMzkxTVpSeldGQzRuZF9yeXFKeWhoek5rVnJ1REVmOHNaVnJEYzhXWl9fRG1aQU00Z1QwcUl3QjFabjE1X1lZR2NhQTZIWS1yWGtjcnVqcmgxS1pGSUJSaDN0ZkcwM0xmRzVJdVcxVDEwVHUwdkJ6WEZhOW85QWUtMzhQTXdYRDhpcWt4UkRtZ0MteFhBZWx4Smg4WkZJdDM0ZmdR?oc=5",
+          "published": "Fri, 25 Dec 2026 00:30:00 GMT"
+        },
+        {
+          "title": "Satoshi Moving Bitcoin in 2026? Polymarket Says Under 1% - FinanceFeeds",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOclBNSHprTjBMUWVhTmZpMXkzSFRsbzZkdUpTazdRSkFHTVRqeERMZWdObWg2bzVLSExoSGI5V1lfQ0QtVnZLMk9mcHZ3R2xHcE9vQ2tFLUEyVVRVZm42MGM5VjhsaTBhLV9Md2RJU3JoMUpTb3F1Q054aUoxOXpfTGlCN05pVEp5NzN0MlhMSkxteXlnX1dnVHpiSjREZ09EUlZyNVhnVVAzUVp1ZXRXNlBxRVpRNlJLc1lDam9UYk1wZDZSMUtUbg?oc=5",
+          "published": "Sun, 27 Dec 2026 18:00:52 GMT"
+        }
+      ]
+    },
+    {
+      "shock_id": "1144471_1796520600",
+      "market_id": "1144471",
+      "question": "Will Satoshi move any Bitcoin in 2026?",
+      "category": "crypto",
+      "source": "active",
+      "timestamp_utc": "2026-12-06T01:30:00+00:00",
+      "price_before": 0.53,
+      "price_after": 0.428,
+      "delta_pp": -10.2,
+      "volume_usd": 24717006.12,
+      "liquidity_usd": 241679.62,
+      "driver_tag": "CROSS_MARKET_MOVE",
+      "explanation": "Probability repriced -10.2 pp in a crypto market; verify concurrent spot-price momentum in the overlay tab.",
+      "narrator": "rule_based",
+      "search_query": "Satoshi move any Bitcoin",
+      "headlines": [
+        {
+          "title": "Satoshi Nakamoto Mystery Suddenly Deepens As Bitcoin Price Braces For Massive 2027 \u2018Shock\u2019 - Forbes",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMFQyT1hLNG05UEU4dU1SdDlSYkluNnd5TFNFaW92akF0WDRoeWhkVW5GbTNDZE1vUjQxeE5wY0VxWFEyRWJoS05Lc2ktamllNDM0ZnNiRy03cWotZE1Fbm1faEE2NF9ETFNDeWNEeHN6ejZXZVVLSmpsLS1XY05qanVhdFhZYkdtNEVYUDJxeGJHWGhnMHNLMzB5ZXpkRnoxMG45Um10YTREYlJKOHhNdmZIcjRNejZEMFpYUWNLUUFjYzVFeFluTUpmdVQ4RzB1YUljUGJRN2RxUjVJ?oc=5",
+          "published": "Sun, 27 Dec 2026 12:35:00 GMT"
+        },
+        {
+          "title": "Bitcoin\u2019s Worst Nightmare: Satoshi\u2019s Return and a $52 Billion Paradox - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVC1vMzkxTVpSeldGQzRuZF9yeXFKeWhoek5rVnJ1REVmOHNaVnJEYzhXWl9fRG1aQU00Z1QwcUl3QjFabjE1X1lZR2NhQTZIWS1yWGtjcnVqcmgxS1pGSUJSaDN0ZkcwM0xmRzVJdVcxVDEwVHUwdkJ6WEZhOW85QWUtMzhQTXdYRDhpcWt4UkRtZ0MteFhBZWx4Smg4WkZJdDM0ZmdR?oc=5",
+          "published": "Fri, 25 Dec 2026 00:30:00 GMT"
+        },
+        {
+          "title": "Satoshi Moving Bitcoin in 2026? Polymarket Says Under 1% - FinanceFeeds",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOclBNSHprTjBMUWVhTmZpMXkzSFRsbzZkdUpTazdRSkFHTVRqeERMZWdObWg2bzVLSExoSGI5V1lfQ0QtVnZLMk9mcHZ3R2xHcE9vQ2tFLUEyVVRVZm42MGM5VjhsaTBhLV9Md2RJU3JoMUpTb3F1Q054aUoxOXpfTGlCN05pVEp5NzN0MlhMSkxteXlnX1dnVHpiSjREZ09EUlZyNVhnVVAzUVp1ZXRXNlBxRVpRNlJLc1lDam9UYk1wZDZSMUtUbg?oc=5",
+          "published": "Sun, 27 Dec 2026 18:00:52 GMT"
+        }
+      ]
+    },
+    {
+      "shock_id": "2431414_1798158600",
+      "market_id": "2431414",
+      "question": "Will OpenAI have the best AI model at the end of December 2026?",
+      "category": "tech",
+      "source": "active",
+      "timestamp_utc": "2026-12-25T00:30:00+00:00",
+      "price_before": 0.833,
+      "price_after": 0.9205,
+      "delta_pp": 8.75,
+      "volume_usd": 1547203.85,
+      "liquidity_usd": 18011.13,
+      "driver_tag": "NEWS_CATALYST",
+      "explanation": "Repriced up 8.8 pp alongside active news coverage (3 recent headline(s) matched).",
+      "narrator": "rule_based",
+      "search_query": "OpenAI best model",
+      "headlines": [
+        {
+          "title": "OpenAI resumes testing AI model whose agents created 'daughter,' held wedding - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSE9yS0Q3RlF6TzFzbnBOMEZGMWhSYXgxeTVEYjMyMUdQUDVOUnN6elc0ejJSRjJ5RE01VXRlTjRtbFR2TVF5QzNRbm9lWjg3MG4xRDB4cm5Jb09qT2h3UzRlUkJtTFo2alJqYjNCdDFnTHpxWUtIVkJ4LWZjT2I1UEFhTzh4V0t0a0IxWFNRTml3emRodW9qMTNxQ25ETUl2TjJPYjcwY3pybVBQTTlfbmJJQXRNSzdQNlZHQ3JyZ1FGQmtCVlJnSXppREt1VFk?oc=5",
+          "published": "Thu, 24 Dec 2026 15:54:32 GMT"
+        },
+        {
+          "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak - OpenAI",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHQktmdDhocEszSDlCc0tFUXZ5R3RlOHF6X0dKamVDTjhnbzBmUGZJb1ZFSHI5TGZ2S0pibUZNSEVmclFLSDI0dDBuUEpDSjdkNlVMSHJaUnFUazZHTkk1Ng?oc=5",
+          "published": "Mon, 21 Dec 2026 20:37:25 GMT"
+        },
+        {
+          "title": "Best of 2026: SpaceXAI\u2019s Grok 4.5 Undercuts Anthropic and OpenAI on Coding Agent Pricing - DevOps.com",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcFBYZEZhQW11bUNtTlVUbUowRVFrSUdjYkFhX2huNVRxOUI0YnMybXVza0RVMlc2ZWZPZTFFcnFrWXFUWXdKcFVZYURWdHhOZ3dlTjN6Wl9hVDN0UWJyX2wwR3RxZFY1bUE0MW5lbHFiOFlucE9CNDV1YUo4bDdUQi16ZW11ODVZdFZIUmFkeGJ2Um14cUFNbXVXM3h2OUpXeHFnbGhrZTE?oc=5",
+          "published": "Sun, 27 Dec 2026 20:18:38 GMT"
+        }
+      ]
+    },
+    {
+      "shock_id": "7287077_1796441400",
+      "market_id": "7287077",
+      "question": "Jensen Huang announced resignation or removal again by December 31, 2026?",
+      "category": "news",
+      "source": "active",
+      "timestamp_utc": "2026-12-05T03:30:00+00:00",
+      "price_before": 0.182,
+      "price_after": 0.268,
+      "delta_pp": 8.6,
+      "volume_usd": 5321068.04,
+      "liquidity_usd": 87613.71,
+      "driver_tag": "NEWS_CATALYST",
+      "explanation": "Repriced up 8.6 pp alongside active news coverage (3 recent headline(s) matched).",
+      "narrator": "rule_based",
+      "search_query": "Jensen Huang announced resignation removal",
+      "headlines": [
+        {
+          "title": "Nvidia\u2019s Jensen Huang resigns, CFO Colette Kress named interim CEO - Fortune",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE16RXdKZFNLdkZ2Vl93cl9DZGl1UDhUT0F6WFUzRW5KNlZ5OFBqdFdUTF85Y1VDSVdINzdtUC1aeTh5YzREdThSMl9JeHVudTZWdC1lemctX1V2d2kzdTFSaG90U0M5WVhmUGhCOGQ3cmRxZkNzX0t3?oc=5",
+          "published": "Wed, 11 Nov 2026 08:00:00 GMT"
+        },
+        {
+          "title": "Jensen Huang announced resignation or removal by\u2026 Final Result & Prediction Market - CryptoSlate",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbFNSem1wVm1qbkt4c2M0QjB4Q1c4bUlHYmVKNXBpUERLLWFkM0NndlAtREZUalVwVE5jbjd1M29kVjhMSFhGbXpoWThNbzFLZ2tXeVh5UU9uLUIzVnpQZENaYmx6bVBYTWI1UHNpbXlWc3NJYzVoQkRERzJZT3NpZFlEcHEzWmdUbS1oMGJlM2RkeG0wVDMwS0s4VUZPUkpFc2FrOXRiaw?oc=5",
+          "published": "Thu, 12 Nov 2026 08:00:00 GMT"
+        },
+        {
+          "title": "Nvidia\u2019s Jensen Huang frustrates Congress again. Is there a way Washington can oust him? - MarketWatch",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWldLeGxXQ18xMnkxcXVpS1hJRnFUYU5PbmVuUGtSUDBnN3p5a1hDdjhtQlBlRVlDVGVURUpLa1kyNDhLbVJFS3UyYVpxUnhGMld5M1RZTFZIek5DUjdQZ3hiVDVNWnFVMjVZLVBid1RjNF9JT1MtQk0wLVh4ajZ5NzJmdHpTRUpjaUtodzIyRG45TVF1SmhPc0RYUXVfaWE3eHM4ZE9rejR5aFktV0xjVmo5YlVueTEzOF9Yby1mSldua0U4NlM4?oc=5",
+          "published": "Fri, 11 Dec 2026 08:00:00 GMT"
+        }
+      ]
+    },
+    {
+      "shock_id": "1117222_1798162200",
+      "market_id": "1117222",
+      "question": "Miguel D\u00edaz-Canel out as leader of Cuba by December 31?",
+      "category": "news",
+      "source": "active",
+      "timestamp_utc": "2026-12-25T01:30:00+00:00",
+      "price_before": 0.063,
+      "price_after": 0.1445,
+      "delta_pp": 8.15,
+      "volume_usd": 1534969.21,
+      "liquidity_usd": 87690.71,
+      "driver_tag": "NEWS_CATALYST",
+      "explanation": "Repriced up 8.1 pp alongside active news coverage (3 recent headline(s) matched).",
+      "narrator": "rule_based",
+      "search_query": "Miguel az-Canel out leader Cuba",
+      "headlines": [
+        {
+          "title": "D\u00edaz-Canel says Cuba will not surrender to possible US military aggression - Yahoo News Singapore",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5INEZEaVl2UVllMGExNm5qQ2dqaXkxemZ2dDZ2Z0xEMjN5YjZaVWpPeExsRU5FY3lfd2pBMTVCTjRjM090MkZRMXBpLXlGaUZKaEhfbW1UM1kwRzcxNGZPRGo4UnZ2bW1pWTM0cjdn?oc=5",
+          "published": "Sun, 27 Dec 2026 15:10:04 GMT"
+        },
+        {
+          "title": "U.S. Escalates Pressure on Cuban Leadership: Accept Exile or Risk Invasion - The New York Times",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOa0hJRU9iWXRJUmkza0pVbXVkSENaWW0wWmlJcHFTal9wMWRUZXprcmVybGNCbTBOeG1heFpZbS1keGZwQk13cXFuM2RJWDYxamd5cm1ERjdlR0tkRmZiUk82Ry1xM1U1OHphVnlMTWZ6elhZMEd3Q3drN0xVeTlpM0Zn?oc=5",
+          "published": "Fri, 11 Dec 2026 08:00:00 GMT"
+        },
+        {
+          "title": "Fears grow US will launch strikes on Cuba as military carries out training exercises - The Independent",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeDMwRHRjcjZXdUtHM2pUM0dLcEcyM1lhTEZabDBlRTZPQ0FnSmdCZVFnZkVMeTJzbXNLV0t2YmRJOXJYekJPeFB2SEtKZVQ4Vlpad3JKaDBzenhhSS1jamFCdHR3NEFTRzFLejRtLTlHc2diNzc4VWZKVWhQdEJMblhELU9ZM3dHQldhU2g0R2RTSW5jQy1jekNHWlA?oc=5",
+          "published": "Tue, 22 Dec 2026 14:10:00 GMT"
+        }
+      ]
+    }
+  ],
+  "driver_counts": {
+    "NEWS_CATALYST": 7,
+    "CROSS_MARKET_MOVE": 5
+  }
+}
