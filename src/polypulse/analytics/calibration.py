@@ -152,11 +152,12 @@ def analyze_structure_and_liquidity(con: duckdb.DuckDBPyConnection) -> dict[str,
     top_10pct_n = max(1, int(np.ceil(len(vols) * 0.10)))
     top_10pct_share = float(vols[:top_10pct_n].sum() / total_vol)
 
+    markets["is_open"] = markets["active"].astype(bool) & ~markets["closed"].astype(bool)
     cat_rows = (
         markets.groupby("category", as_index=False)
         .agg(
             markets=("market_id", "count"),
-            active=("active", "sum"),
+            active=("is_open", "sum"),
             total_volume_usd=("volume_usd", "sum"),
             median_volume_usd=("volume_usd", "median"),
         )

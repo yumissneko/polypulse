@@ -30,6 +30,7 @@ def test_infer_category_classification() -> None:
     assert infer_category({"question": "Will Arsenal win the Premier League?"}) == "sports"
     assert infer_category({"question": "Will the Federal Reserve cut rates?"}) == "finance"
     assert infer_category({"question": "Will OpenAI release GPT-5?"}) == "tech"
+    assert infer_category({"question": "Will Google have the best AI model?"}) == "tech"
     assert infer_category({"question": "Will Donald Trump win the election?"}) == "politics"
 
 

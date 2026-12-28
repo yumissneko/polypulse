@@ -37,22 +37,22 @@ _CATEGORY_RULES: tuple[tuple[str, re.Pattern[str]], ...] = (
         ),
     ),
     (
+        "tech",
+        re.compile(
+            r"\b(openai|chatgpt|gpt-?\d|anthropic|claude|gemini|deepseek|llama|mistral|"
+            r"ai\b|agi\b|artificial intelligence|llm|best .*model|release.*model|spacex|"
+            r"starship|mars|nasa|iphone|semiconductor|chip|quantum|robotics|autonomous|"
+            r"waymo|tiktok|twitter|x\.com|youtube|netflix|software|app store)\b",
+            re.IGNORECASE,
+        ),
+    ),
+    (
         "finance",
         re.compile(
             r"\b(fed|federal reserve|fomc|interest rate|rate cut|rate hike|bps|inflation|cpi|"
             r"gdp|recession|s&p ?500|nasdaq|dow jones|nvidia|nvda|apple|aapl|tesla|tsla|"
             r"microsoft|msft|amazon|amzn|google|googl|meta|earnings|ipo|stock|stocks|bond|"
             r"treasury|yield|gold|oil|wti|brent|eur/usd|usd/|tariff|market cap|bank)\b",
-            re.IGNORECASE,
-        ),
-    ),
-    (
-        "tech",
-        re.compile(
-            r"\b(openai|chatgpt|gpt-?\d|anthropic|claude|gemini|deepseek|llama|mistral|"
-            r"ai\b|agi\b|artificial intelligence|llm|spacex|starship|mars|nasa|iphone|"
-            r"semiconductor|chip|quantum|robotics|autonomous|waymo|tiktok|twitter|x\.com|"
-            r"youtube|netflix|software|app store|release.*model)\b",
             re.IGNORECASE,
         ),
     ),

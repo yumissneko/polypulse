@@ -119,9 +119,10 @@ def run_ingestion(
             subset_keys=["market_id"],
             sort_by=["market_id"],
         )
+        open_count = int((all_markets_df["active"] & ~all_markets_df["closed"]).sum())
         print(
             f"      Saved {len(all_markets_df):,} unique markets "
-            f"(active={int(all_markets_df['active'].sum()):,}, "
+            f"(open={open_count:,}, "
             f"resolved_binary={int(all_markets_df['resolved_outcome'].notna().sum()):,})"
         )
 
