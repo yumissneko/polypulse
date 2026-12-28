@@ -215,7 +215,8 @@ def main() -> None:
         if not horizons:
             st.info("Calibration summary not available yet.")
         else:
-            choice = st.selectbox("Forecast horizon before resolution", horizons, index=0)
+            default_idx = horizons.index(primary_h) if primary_h in horizons else 0
+            choice = st.selectbox("Forecast horizon before resolution", horizons, index=default_idx)
             h_data = cal["horizons"][choice]
             rel_df = pd.DataFrame(h_data.get("reliability", []))
 
@@ -255,7 +256,7 @@ def main() -> None:
                     fig.update_yaxes(title="Actual YES Rate", tickformat=".0%", range=[0, 1])
                     st.plotly_chart(
                         _style_fig(fig, title=f"Reliability Diagram ({choice} before resolution)"),
-                        use_container_width=True,
+                        width="stretch",
                     )
             with c2:
                 by_cat_df = pd.DataFrame(cal.get("by_category", []))
@@ -273,7 +274,7 @@ def main() -> None:
                     fig_cat.update_xaxes(title="Brier Score (lower is better)")
                     st.plotly_chart(
                         _style_fig(fig_cat, title="Calibration Error by Category"),
-                        use_container_width=True,
+                        width="stretch",
                     )
 
             fl = cal.get("favorite_longshot_bias", {})
@@ -294,7 +295,7 @@ def main() -> None:
             misses = pd.DataFrame(cal.get("biggest_misses", []))
             if not misses.empty:
                 st.subheader("Largest Historical Calibration Misses")
-                st.dataframe(misses, use_container_width=True, hide_index=True)
+                st.dataframe(misses, width="stretch", hide_index=True)
 
     # --- TAB 3: Event Study & Liquidity ---
     with tab3:
@@ -326,7 +327,7 @@ def main() -> None:
                 fig_es.update_yaxes(title="Signed Move (+drift / -reversion)")
                 st.plotly_chart(
                     _style_fig(fig_es, title="Post-Shock Event Study"),
-                    use_container_width=True,
+                    width="stretch",
                 )
             else:
                 st.info("Event study data is empty.")
@@ -360,7 +361,7 @@ def main() -> None:
                     fig_sp.update_yaxes(title="Bid-Ask Spread")
                     st.plotly_chart(
                         _style_fig(fig_sp, title="Liquidity Efficiency: Spread vs. Volume"),
-                        use_container_width=True,
+                        width="stretch",
                     )
 
         cat_df = pd.DataFrame(structure.get("category_breakdown", []))
@@ -368,7 +369,7 @@ def main() -> None:
             st.subheader("Volume Concentration by Category")
             st.dataframe(
                 cat_df[["category", "markets", "active", "total_volume_usd", "volume_share"]],
-                use_container_width=True,
+                width="stretch",
                 hide_index=True,
             )
 
@@ -404,7 +405,7 @@ def main() -> None:
             _style_fig(fig_ov, height=400, title=sel["question"])
             fig_ov.update_yaxes(title_text="Implied Probability (%)", secondary_y=False)
             fig_ov.update_yaxes(title_text=sel["ticker_label"], secondary_y=True)
-            st.plotly_chart(fig_ov, use_container_width=True)
+            st.plotly_chart(fig_ov, width="stretch")
 
             lags_df = pd.DataFrame(sel.get("lags", []))
             if not lags_df.empty:
@@ -421,7 +422,7 @@ def main() -> None:
                 fig_lag.update_yaxes(title="Cross-Correlation")
                 st.plotly_chart(
                     _style_fig(fig_lag, height=300, title="Lead-Lag Cross-Correlation"),
-                    use_container_width=True,
+                    width="stretch",
                 )
         else:
             st.info(
