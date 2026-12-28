@@ -1,63 +1,63 @@
 {
-  "built_at_utc": "2026-12-28T07:34:17.949711+00:00",
+  "built_at_utc": "2026-12-28T22:33:28.023068+00:00",
   "duckdb_path": "polypulse.duckdb",
   "table_counts": {
     "dim_categories": 6,
     "dim_events": 349,
     "dim_markets": 1000,
-    "fct_quotes": 100,
-    "fct_price_history": 127375,
+    "fct_quotes": 122,
+    "fct_price_history": 183978,
     "fct_resolved_outcomes": 600
   },
   "category_summary": [
     {
       "category": "politics",
-      "market_count": 389,
+      "market_count": 390,
       "active_count": 222.0,
-      "resolved_count": 167.0,
-      "total_volume_usd": 14677370553.28
+      "resolved_count": 168.0,
+      "total_volume_usd": 14733424908.76
     },
     {
       "category": "sports",
-      "market_count": 268,
+      "market_count": 271,
       "active_count": 65.0,
-      "resolved_count": 203.0,
-      "total_volume_usd": 11193985726.13
+      "resolved_count": 206.0,
+      "total_volume_usd": 11362931040.59
     },
     {
       "category": "finance",
-      "market_count": 119,
-      "active_count": 25.0,
+      "market_count": 120,
+      "active_count": 26.0,
       "resolved_count": 94.0,
-      "total_volume_usd": 4522099804.91
+      "total_volume_usd": 4528935969.89
     },
     {
       "category": "news",
-      "market_count": 173,
-      "active_count": 54.0,
-      "resolved_count": 119.0,
-      "total_volume_usd": 4098311127.43
+      "market_count": 168,
+      "active_count": 53.0,
+      "resolved_count": 115.0,
+      "total_volume_usd": 3874455226.23
     },
     {
       "category": "crypto",
       "market_count": 41,
       "active_count": 26.0,
       "resolved_count": 15.0,
-      "total_volume_usd": 833176232.94
+      "total_volume_usd": 833743457.77
     },
     {
       "category": "tech",
       "market_count": 10,
       "active_count": 8.0,
       "resolved_count": 2.0,
-      "total_volume_usd": 167621310.13
+      "total_volume_usd": 167623810.13
     }
   ],
   "null_profile": {
     "markets_missing_price_0": 0,
     "markets_missing_end_ts": 8,
     "markets_non_binary": 0,
-    "quotes_one_sided": 5
+    "quotes_one_sided": 12
   },
   "quality_checks": [
     {

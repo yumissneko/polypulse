@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-28T07:34:22.139090+00:00",
+  "updated_at_utc": "2026-12-28T22:33:29.667172+00:00",
   "items": [
     {
       "shock_id": "2431412_1797364800",
@@ -206,6 +206,40 @@
       ]
     },
     {
+      "shock_id": "1107878_1798442100",
+      "market_id": "1107878",
+      "question": "Will the U.S. invade Cuba in 2026?",
+      "category": "politics",
+      "source": "active",
+      "timestamp_utc": "2026-12-28T07:15:00+00:00",
+      "price_before": 0.0665,
+      "price_after": 0.1875,
+      "delta_pp": 12.1,
+      "volume_usd": 8810211.88,
+      "liquidity_usd": 216812.22,
+      "driver_tag": "NEWS_CATALYST",
+      "explanation": "Repriced up 12.1 pp alongside active news coverage (3 recent headline(s) matched).",
+      "narrator": "rule_based",
+      "search_query": "invade Cuba",
+      "headlines": [
+        {
+          "title": "Why has the US struck Cuba and what do we know so far? - BBC",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vOFhlaUQyNHBWS01lSmk5OUNNdjNza1dMc1BfLVJwOU02Yk1fWmhDZkQ0UzlSXzNOZERaOXB6TXlacHVyNU81Qm50WXFSQVpQRlFxVFVlNDQzOU0?oc=5",
+          "published": "Mon, 28 Dec 2026 20:28:25 GMT"
+        },
+        {
+          "title": "Will The U.S. Invade Cuba? Here\u2019s What We Know About Attack Speculation - Forbes",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSGl0OU1md1h2TVg0bXU2TTQwZ01ITXp5cllCR19pdmpkNEVaM2RfeWp5ZmE1Um40bGhPLUg2Vzk4di1oYTNVTkp3YnNGNHFwUE9yaXRtbWZyOWxPOEItb3dLTTJtc1ZTSWt6VUhrbUZMUXNPbEpQdkxUY1VBYXFqV1lBVGNLMEZocTliRFNEVGo0NEdERVdyU1JRb1dRaUdvYnFQUjVJX0RDbVh1dlV6MDZ6dGJ1X09abHNjQXdheV9ZdnczTHN4Qm8xMkFqX2hVWlE?oc=5",
+          "published": "Sun, 27 Dec 2026 17:06:37 GMT"
+        },
+        {
+          "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture - AP News",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzOGQtelF1elZCU3FxU2NoQUpDbGMweEszcGlpNmM4VTFtSGE0bkFZOU12M1dUcjQxbFVvS2VkcXpEb3p3SmdCWHhaRFY4ZGlJR1dsTk5YSENTd3dKZWNtZjB3VTFVQ1pVY3dMWVEtV3JfelhOb2YyTWxjRENnWlU?oc=5",
+          "published": "Mon, 28 Dec 2026 21:21:00 GMT"
+        }
+      ]
+    },
+    {
       "shock_id": "3215012_1796844600",
       "market_id": "3215012",
       "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
@@ -308,6 +342,40 @@
       ]
     },
     {
+      "shock_id": "716942_1798473000",
+      "market_id": "716942",
+      "question": "Will there be at least 10000 measles cases in the U.S. in 2026?",
+      "category": "news",
+      "source": "active",
+      "timestamp_utc": "2026-12-28T15:50:00+00:00",
+      "price_before": 0.702,
+      "price_after": 0.7965,
+      "delta_pp": 9.45,
+      "volume_usd": 6703456.22,
+      "liquidity_usd": 4361.94,
+      "driver_tag": "THIN_LIQUIDITY",
+      "explanation": "Sharp +9.5 pp move on thin liquidity ($4,362, spread 0.028); moderate flow can move implied odds disproportionately.",
+      "narrator": "rule_based",
+      "search_query": "there least 10000 measles cases",
+      "headlines": [
+        {
+          "title": "Arizona has had 345 measles cases since 2025 - KOLD",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZU4tLU9hUzJhcHBESE5fNlFpeVRXUFdlcXJQMmRpaXFkaFFSazlRUlZuREFPQXM5WnFXV1RSalFDb0pOemh2WnJoT1pqVGJUMC1SUnl6WlNUaVJwbXkxN0tpN01ZQWlzaF9RUGRwVVdkV20tRDVyTGVUSnR1b0oyUnl6SQ?oc=5",
+          "published": "Mon, 28 Dec 2026 20:04:00 GMT"
+        },
+        {
+          "title": "CDC unveils plan to regain measles elimination status amid rising cases - NPR",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSmtyY1M2WXlTMDM4VzFVRko4TVFwclQ2VEFsdzhKS205MFNDQkdsSEZvNGJIQ2JnX0ptMjVUc3B5aDBnNVBlXzJLTHhRSkNZQWxIV0I0Y1RrZmFLM0hYUFlCSUkxWDQ3akdYT2NrZzdOazEwcUxMUFRsYldQUlFFOWV6RHpBRVE0VEQyX2ZEZmI5WUI0c3VlTnZDZ1hzTXdwZmJjMmY1QVE3WVowU1ZsQkZWSE1zdWs?oc=5",
+          "published": "Tue, 22 Dec 2026 23:17:45 GMT"
+        },
+        {
+          "title": "Measles cases near 10,000 in U.S. in 2026, and concerns rise with holidays - Chief Healthcare Executive",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZXBrckJ2eTFTaFh2NDU3bjcyUWRaM3NLWFF2YWxhN1djNndqc25zOGJiMjZWWE9QT3lOVjBqRHdxVVJhT0Y4ZFNybzV1ellYbk9tNHRrTi1lcURjcXdGSExMQ0ZJWVNXV0FnVjZ4UzFYNUF5QzBLZWZtamtONklzd184bkxNdzZ0a0JiYWVWR2dhTzA4TnZLVjVINHp1cmJMSEJCOEdJNzUzbnZZOUlYRWZfVnZCQXBNWlE?oc=5",
+          "published": "Wed, 23 Dec 2026 08:36:47 GMT"
+        }
+      ]
+    },
+    {
       "shock_id": "2431414_1798158600",
       "market_id": "2431414",
       "question": "Will OpenAI have the best AI model at the end of December 2026?",
@@ -340,78 +408,11 @@
           "published": "Sun, 27 Dec 2026 20:18:38 GMT"
         }
       ]
-    },
-    {
-      "shock_id": "7287077_1796441400",
-      "market_id": "7287077",
-      "question": "Jensen Huang announced resignation or removal again by December 31, 2026?",
-      "category": "news",
-      "source": "active",
-      "timestamp_utc": "2026-12-05T03:30:00+00:00",
-      "price_before": 0.182,
-      "price_after": 0.268,
-      "delta_pp": 8.6,
-      "volume_usd": 5321068.04,
-      "liquidity_usd": 87613.71,
-      "driver_tag": "NEWS_CATALYST",
-      "explanation": "Repriced up 8.6 pp alongside active news coverage (3 recent headline(s) matched).",
-      "narrator": "rule_based",
-      "search_query": "Jensen Huang announced resignation removal",
-      "headlines": [
-        {
-          "title": "Nvidia\u2019s Jensen Huang resigns, CFO Colette Kress named interim CEO - Fortune",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE16RXdKZFNLdkZ2Vl93cl9DZGl1UDhUT0F6WFUzRW5KNlZ5OFBqdFdUTF85Y1VDSVdINzdtUC1aeTh5YzREdThSMl9JeHVudTZWdC1lemctX1V2d2kzdTFSaG90U0M5WVhmUGhCOGQ3cmRxZkNzX0t3?oc=5",
-          "published": "Wed, 11 Nov 2026 08:00:00 GMT"
-        },
-        {
-          "title": "Jensen Huang announced resignation or removal by\u2026 Final Result & Prediction Market - CryptoSlate",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbFNSem1wVm1qbkt4c2M0QjB4Q1c4bUlHYmVKNXBpUERLLWFkM0NndlAtREZUalVwVE5jbjd1M29kVjhMSFhGbXpoWThNbzFLZ2tXeVh5UU9uLUIzVnpQZENaYmx6bVBYTWI1UHNpbXlWc3NJYzVoQkRERzJZT3NpZFlEcHEzWmdUbS1oMGJlM2RkeG0wVDMwS0s4VUZPUkpFc2FrOXRiaw?oc=5",
-          "published": "Thu, 12 Nov 2026 08:00:00 GMT"
-        },
-        {
-          "title": "Nvidia\u2019s Jensen Huang frustrates Congress again. Is there a way Washington can oust him? - MarketWatch",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWldLeGxXQ18xMnkxcXVpS1hJRnFUYU5PbmVuUGtSUDBnN3p5a1hDdjhtQlBlRVlDVGVURUpLa1kyNDhLbVJFS3UyYVpxUnhGMld5M1RZTFZIek5DUjdQZ3hiVDVNWnFVMjVZLVBid1RjNF9JT1MtQk0wLVh4ajZ5NzJmdHpTRUpjaUtodzIyRG45TVF1SmhPc0RYUXVfaWE3eHM4ZE9rejR5aFktV0xjVmo5YlVueTEzOF9Yby1mSldua0U4NlM4?oc=5",
-          "published": "Fri, 11 Dec 2026 08:00:00 GMT"
-        }
-      ]
-    },
-    {
-      "shock_id": "1117222_1798162200",
-      "market_id": "1117222",
-      "question": "Miguel D\u00edaz-Canel out as leader of Cuba by December 31?",
-      "category": "news",
-      "source": "active",
-      "timestamp_utc": "2026-12-25T01:30:00+00:00",
-      "price_before": 0.063,
-      "price_after": 0.1445,
-      "delta_pp": 8.15,
-      "volume_usd": 1534969.21,
-      "liquidity_usd": 87690.71,
-      "driver_tag": "NEWS_CATALYST",
-      "explanation": "Repriced up 8.1 pp alongside active news coverage (3 recent headline(s) matched).",
-      "narrator": "rule_based",
-      "search_query": "Miguel az-Canel out leader Cuba",
-      "headlines": [
-        {
-          "title": "D\u00edaz-Canel says Cuba will not surrender to possible US military aggression - Yahoo News Singapore",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5INEZEaVl2UVllMGExNm5qQ2dqaXkxemZ2dDZ2Z0xEMjN5YjZaVWpPeExsRU5FY3lfd2pBMTVCTjRjM090MkZRMXBpLXlGaUZKaEhfbW1UM1kwRzcxNGZPRGo4UnZ2bW1pWTM0cjdn?oc=5",
-          "published": "Sun, 27 Dec 2026 15:10:04 GMT"
-        },
-        {
-          "title": "U.S. Escalates Pressure on Cuban Leadership: Accept Exile or Risk Invasion - The New York Times",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOa0hJRU9iWXRJUmkza0pVbXVkSENaWW0wWmlJcHFTal9wMWRUZXprcmVybGNCbTBOeG1heFpZbS1keGZwQk13cXFuM2RJWDYxamd5cm1ERjdlR0tkRmZiUk82Ry1xM1U1OHphVnlMTWZ6elhZMEd3Q3drN0xVeTlpM0Zn?oc=5",
-          "published": "Fri, 11 Dec 2026 08:00:00 GMT"
-        },
-        {
-          "title": "Fears grow US will launch strikes on Cuba as military carries out training exercises - The Independent",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeDMwRHRjcjZXdUtHM2pUM0dLcEcyM1lhTEZabDBlRTZPQ0FnSmdCZVFnZkVMeTJzbXNLV0t2YmRJOXJYekJPeFB2SEtKZVQ4Vlpad3JKaDBzenhhSS1jamFCdHR3NEFTRzFLejRtLTlHc2diNzc4VWZKVWhQdEJMblhELU9ZM3dHQldhU2g0R2RTSW5jQy1jekNHWlA?oc=5",
-          "published": "Tue, 22 Dec 2026 14:10:00 GMT"
-        }
-      ]
     }
   ],
   "driver_counts": {
-    "NEWS_CATALYST": 7,
-    "CROSS_MARKET_MOVE": 5
+    "NEWS_CATALYST": 6,
+    "CROSS_MARKET_MOVE": 5,
+    "THIN_LIQUIDITY": 1
   }
 }
