@@ -7,6 +7,8 @@ PROJECT_ROOT = Path(__file__).resolve().parents[2]
 DATA_DIR = PROJECT_ROOT / "data"
 RAW_DATA_DIR = DATA_DIR / "raw"
 PROCESSED_DATA_DIR = DATA_DIR / "processed"
+SNAPSHOTS_DIR = DATA_DIR / "snapshots"
+SUMMARIES_DIR = DATA_DIR / "summaries"
 SQL_DIR = PROJECT_ROOT / "sql"
 DASHBOARD_DIR = PROJECT_ROOT / "dashboard"
 REPORTS_DIR = PROJECT_ROOT / "reports"
@@ -48,5 +50,13 @@ BOOTSTRAP_SAMPLES = 1_000
 
 def ensure_directories() -> None:
     """Create expected local directories if they are missing."""
-    for path in (RAW_DATA_DIR, PROCESSED_DATA_DIR, SQL_DIR, DASHBOARD_DIR, FIGURES_DIR):
+    for path in (
+        RAW_DATA_DIR,
+        PROCESSED_DATA_DIR,
+        SNAPSHOTS_DIR,
+        SUMMARIES_DIR,
+        SQL_DIR,
+        DASHBOARD_DIR,
+        FIGURES_DIR,
+    ):
         path.mkdir(parents=True, exist_ok=True)
