@@ -1,12 +1,12 @@
 {
-  "built_at_utc": "2026-12-29T07:15:19.953608+00:00",
+  "built_at_utc": "2026-12-29T20:01:36.744426+00:00",
   "duckdb_path": "polypulse.duckdb",
   "table_counts": {
     "dim_categories": 6,
     "dim_events": 349,
     "dim_markets": 1000,
-    "fct_quotes": 202,
-    "fct_price_history": 208498,
+    "fct_quotes": 209,
+    "fct_price_history": 234300,
     "fct_resolved_outcomes": 600
   },
   "category_summary": [
@@ -15,49 +15,49 @@
       "market_count": 390,
       "active_count": 222.0,
       "resolved_count": 168.0,
-      "total_volume_usd": 14734895779.01
+      "total_volume_usd": 14736938127.23
     },
     {
       "category": "sports",
       "market_count": 271,
       "active_count": 65.0,
       "resolved_count": 206.0,
-      "total_volume_usd": 11362932465.99
+      "total_volume_usd": 11362956534.92
     },
     {
       "category": "finance",
       "market_count": 120,
       "active_count": 26.0,
       "resolved_count": 94.0,
-      "total_volume_usd": 4529536211.09
+      "total_volume_usd": 4530397839.73
     },
     {
       "category": "news",
       "market_count": 168,
       "active_count": 53.0,
       "resolved_count": 115.0,
-      "total_volume_usd": 3875032469.98
+      "total_volume_usd": 3875516149.96
     },
     {
       "category": "crypto",
       "market_count": 41,
       "active_count": 26.0,
       "resolved_count": 15.0,
-      "total_volume_usd": 834234432.96
+      "total_volume_usd": 834580854.57
     },
     {
       "category": "tech",
       "market_count": 10,
       "active_count": 8.0,
       "resolved_count": 2.0,
-      "total_volume_usd": 167623810.13
+      "total_volume_usd": 167623900.24
     }
   ],
   "null_profile": {
     "markets_missing_price_0": 0,
     "markets_missing_end_ts": 8,
     "markets_non_binary": 0,
-    "quotes_one_sided": 25
+    "quotes_one_sided": 29
   },
   "quality_checks": [
     {

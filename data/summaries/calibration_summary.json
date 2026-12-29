@@ -1,23 +1,23 @@
 {
   "structure": {
     "total_markets": 1000,
-    "total_volume_usd": 35504255169.17,
-    "volume_gini": 0.5689,
+    "total_volume_usd": 35508013406.65,
+    "volume_gini": 0.5688,
     "top_10pct_volume_share": 0.4337,
     "category_breakdown": [
       {
         "category": "politics",
         "markets": 390,
         "active": 222,
-        "total_volume_usd": 14734895779.014652,
-        "median_volume_usd": 19774441.4017375,
+        "total_volume_usd": 14736938127.22708,
+        "median_volume_usd": 19776170.797503,
         "volume_share": 0.415
       },
       {
         "category": "sports",
         "markets": 271,
         "active": 65,
-        "total_volume_usd": 11362932465.987251,
+        "total_volume_usd": 11362956534.921053,
         "median_volume_usd": 27745325.144072264,
         "volume_share": 0.32
       },
@@ -25,7 +25,7 @@
         "category": "finance",
         "markets": 120,
         "active": 26,
-        "total_volume_usd": 4529536211.089531,
+        "total_volume_usd": 4530397839.731491,
         "median_volume_usd": 25565393.932416506,
         "volume_share": 0.1276
       },
@@ -33,58 +33,58 @@
         "category": "news",
         "markets": 168,
         "active": 53,
-        "total_volume_usd": 3875032469.9820666,
-        "median_volume_usd": 19916478.75097987,
+        "total_volume_usd": 3875516149.956536,
+        "median_volume_usd": 19918108.39097987,
         "volume_share": 0.1091
       },
       {
         "category": "crypto",
         "markets": 41,
         "active": 26,
-        "total_volume_usd": 834234432.9618225,
-        "median_volume_usd": 5868260.631551,
+        "total_volume_usd": 834580854.5724946,
+        "median_volume_usd": 5870901.701551,
         "volume_share": 0.0235
       },
       {
         "category": "tech",
         "markets": 10,
         "active": 8,
-        "total_volume_usd": 167623810.132125,
+        "total_volume_usd": 167623900.239494,
         "median_volume_usd": 2122159.1936875,
         "volume_share": 0.0047
       }
     ],
     "liquidity_efficiency": {
-      "n_quotes": 177,
+      "n_quotes": 180,
       "median_spread": 0.001,
-      "mean_spread": 0.00312,
-      "median_depth_usd": 4700746.35,
-      "spearman_r_logvol_vs_spread": -0.306,
-      "p_value": 3.5e-05
+      "mean_spread": 0.00296,
+      "median_depth_usd": 5207765.86,
+      "spearman_r_logvol_vs_spread": -0.2555,
+      "p_value": 0.000537
     }
   },
   "primary_horizon": "7d",
   "horizons": {
     "30d": {
-      "n_markets": 220,
-      "brier": 0.0723,
-      "brier_ci_low": 0.0495,
-      "brier_ci_high": 0.0988,
-      "baseline_brier": 0.1369,
-      "brier_skill_score": 0.4719,
-      "log_loss": 0.2191,
-      "mean_pred": 0.1308,
-      "base_rate": 0.1636,
+      "n_markets": 249,
+      "brier": 0.073,
+      "brier_ci_low": 0.0518,
+      "brier_ci_high": 0.0966,
+      "baseline_brier": 0.1348,
+      "brier_skill_score": 0.4589,
+      "log_loss": 0.2229,
+      "mean_pred": 0.1309,
+      "base_rate": 0.1606,
       "reliability": [
         {
           "bin_label": "0\u201310%",
           "bin_mid": 0.05,
-          "mean_pred": 0.0123,
-          "actual_rate": 0.0129,
+          "mean_pred": 0.0117,
+          "actual_rate": 0.0169,
           "ci_low": 0.0,
-          "ci_high": 0.0323,
-          "bias": 0.0006,
-          "count": 155
+          "ci_high": 0.0395,
+          "bias": 0.0052,
+          "count": 177
         },
         {
           "bin_label": "10\u201320%",
@@ -99,32 +99,32 @@
         {
           "bin_label": "20\u201330%",
           "bin_mid": 0.25,
-          "mean_pred": 0.2434,
-          "actual_rate": 0.4,
-          "ci_low": 0.2,
-          "ci_high": 0.6667,
-          "bias": 0.1566,
-          "count": 15
+          "mean_pred": 0.2408,
+          "actual_rate": 0.3529,
+          "ci_low": 0.1765,
+          "ci_high": 0.5882,
+          "bias": 0.1122,
+          "count": 17
         },
         {
           "bin_label": "30\u201340%",
           "bin_mid": 0.35,
-          "mean_pred": 0.3469,
-          "actual_rate": 0.5,
-          "ci_low": 0.125,
-          "ci_high": 0.875,
-          "bias": 0.1531,
-          "count": 8
+          "mean_pred": 0.3523,
+          "actual_rate": 0.4444,
+          "ci_low": 0.1111,
+          "ci_high": 0.7778,
+          "bias": 0.0921,
+          "count": 9
         },
         {
           "bin_label": "40\u201350%",
           "bin_mid": 0.45,
-          "mean_pred": 0.4587,
-          "actual_rate": 0.6,
-          "ci_low": 0.2,
+          "mean_pred": 0.4539,
+          "actual_rate": 0.6667,
+          "ci_low": 0.3333,
           "ci_high": 1.0,
-          "bias": 0.1413,
-          "count": 5
+          "bias": 0.2127,
+          "count": 6
         },
         {
           "bin_label": "50\u201360%",
@@ -137,14 +137,24 @@
           "count": 3
         },
         {
+          "bin_label": "60\u201370%",
+          "bin_mid": 0.65,
+          "mean_pred": 0.65,
+          "actual_rate": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0,
+          "bias": 0.35,
+          "count": 1
+        },
+        {
           "bin_label": "70\u201380%",
           "bin_mid": 0.75,
-          "mean_pred": 0.7334,
-          "actual_rate": 0.7143,
-          "ci_low": 0.4286,
+          "mean_pred": 0.7411,
+          "actual_rate": 0.625,
+          "ci_low": 0.25,
           "ci_high": 1.0,
-          "bias": -0.0191,
-          "count": 7
+          "bias": -0.1161,
+          "count": 8
         },
         {
           "bin_label": "80\u201390%",
@@ -159,35 +169,35 @@
         {
           "bin_label": "90\u2013100%",
           "bin_mid": 0.95,
-          "mean_pred": 0.9665,
+          "mean_pred": 0.9596,
           "actual_rate": 1.0,
           "ci_low": 1.0,
           "ci_high": 1.0,
-          "bias": 0.0335,
-          "count": 5
+          "bias": 0.0404,
+          "count": 6
         }
       ]
     },
     "7d": {
-      "n_markets": 229,
-      "brier": 0.0601,
+      "n_markets": 262,
+      "brier": 0.0573,
       "brier_ci_low": 0.0366,
-      "brier_ci_high": 0.0837,
-      "baseline_brier": 0.1442,
-      "brier_skill_score": 0.5831,
-      "log_loss": 0.1897,
-      "mean_pred": 0.1366,
-      "base_rate": 0.1747,
+      "brier_ci_high": 0.078,
+      "baseline_brier": 0.1447,
+      "brier_skill_score": 0.6039,
+      "log_loss": 0.1815,
+      "mean_pred": 0.1432,
+      "base_rate": 0.1756,
       "reliability": [
         {
           "bin_label": "0\u201310%",
           "bin_mid": 0.05,
-          "mean_pred": 0.0105,
-          "actual_rate": 0.0281,
-          "ci_low": 0.0056,
-          "ci_high": 0.0562,
-          "bias": 0.0176,
-          "count": 178
+          "mean_pred": 0.0102,
+          "actual_rate": 0.0249,
+          "ci_low": 0.005,
+          "ci_high": 0.0498,
+          "bias": 0.0147,
+          "count": 201
         },
         {
           "bin_label": "10\u201320%",
@@ -195,39 +205,39 @@
           "mean_pred": 0.1609,
           "actual_rate": 0.2222,
           "ci_low": 0.0,
-          "ci_high": 0.4444,
+          "ci_high": 0.5556,
           "bias": 0.0613,
           "count": 9
         },
         {
           "bin_label": "20\u201330%",
           "bin_mid": 0.25,
-          "mean_pred": 0.2363,
-          "actual_rate": 0.8333,
-          "ci_low": 0.5,
+          "mean_pred": 0.2343,
+          "actual_rate": 0.625,
+          "ci_low": 0.25,
           "ci_high": 1.0,
-          "bias": 0.597,
-          "count": 6
+          "bias": 0.3907,
+          "count": 8
         },
         {
           "bin_label": "30\u201340%",
           "bin_mid": 0.35,
-          "mean_pred": 0.332,
-          "actual_rate": 0.3333,
+          "mean_pred": 0.3377,
+          "actual_rate": 0.5,
           "ci_low": 0.0,
           "ci_high": 1.0,
-          "bias": 0.0013,
-          "count": 3
+          "bias": 0.1623,
+          "count": 4
         },
         {
           "bin_label": "40\u201350%",
           "bin_mid": 0.45,
-          "mean_pred": 0.4404,
-          "actual_rate": 0.25,
+          "mean_pred": 0.4353,
+          "actual_rate": 0.2,
           "ci_low": 0.0,
-          "ci_high": 0.75,
-          "bias": -0.1904,
-          "count": 4
+          "ci_high": 0.6,
+          "bias": -0.2353,
+          "count": 5
         },
         {
           "bin_label": "50\u201360%",
@@ -242,12 +252,12 @@
         {
           "bin_label": "60\u201370%",
           "bin_mid": 0.65,
-          "mean_pred": 0.6459,
-          "actual_rate": 0.75,
-          "ci_low": 0.25,
+          "mean_pred": 0.6472,
+          "actual_rate": 0.6667,
+          "ci_low": 0.3333,
           "ci_high": 1.0,
-          "bias": 0.1041,
-          "count": 4
+          "bias": 0.0194,
+          "count": 6
         },
         {
           "bin_label": "70\u201380%",
@@ -262,55 +272,55 @@
         {
           "bin_label": "80\u201390%",
           "bin_mid": 0.85,
-          "mean_pred": 0.8607,
+          "mean_pred": 0.8437,
           "actual_rate": 1.0,
           "ci_low": 1.0,
           "ci_high": 1.0,
-          "bias": 0.1393,
-          "count": 4
+          "bias": 0.1563,
+          "count": 6
         },
         {
           "bin_label": "90\u2013100%",
           "bin_mid": 0.95,
-          "mean_pred": 0.9658,
+          "mean_pred": 0.9643,
           "actual_rate": 1.0,
           "ci_low": 1.0,
           "ci_high": 1.0,
-          "bias": 0.0342,
-          "count": 12
+          "bias": 0.0357,
+          "count": 14
         }
       ]
     },
     "24h": {
-      "n_markets": 235,
-      "brier": 0.0314,
-      "brier_ci_low": 0.0169,
-      "brier_ci_high": 0.0475,
-      "baseline_brier": 0.1468,
-      "brier_skill_score": 0.7861,
-      "log_loss": 0.1034,
-      "mean_pred": 0.1731,
-      "base_rate": 0.1787,
+      "n_markets": 268,
+      "brier": 0.0305,
+      "brier_ci_low": 0.0178,
+      "brier_ci_high": 0.0467,
+      "baseline_brier": 0.147,
+      "brier_skill_score": 0.7926,
+      "log_loss": 0.1009,
+      "mean_pred": 0.1773,
+      "base_rate": 0.1791,
       "reliability": [
         {
           "bin_label": "0\u201310%",
           "bin_mid": 0.05,
-          "mean_pred": 0.008,
-          "actual_rate": 0.0164,
+          "mean_pred": 0.0082,
+          "actual_rate": 0.0145,
           "ci_low": 0.0,
-          "ci_high": 0.0357,
-          "bias": 0.0084,
-          "count": 183
+          "ci_high": 0.0338,
+          "bias": 0.0063,
+          "count": 207
         },
         {
           "bin_label": "10\u201320%",
           "bin_mid": 0.15,
-          "mean_pred": 0.135,
-          "actual_rate": 0.5,
+          "mean_pred": 0.1538,
+          "actual_rate": 0.3333,
           "ci_low": 0.0,
           "ci_high": 1.0,
-          "bias": 0.365,
-          "count": 2
+          "bias": 0.1795,
+          "count": 3
         },
         {
           "bin_label": "20\u201330%",
@@ -335,12 +345,12 @@
         {
           "bin_label": "40\u201350%",
           "bin_mid": 0.45,
-          "mean_pred": 0.436,
-          "actual_rate": 0.1667,
+          "mean_pred": 0.433,
+          "actual_rate": 0.1429,
           "ci_low": 0.0,
-          "ci_high": 0.5,
-          "bias": -0.2693,
-          "count": 6
+          "ci_high": 0.4286,
+          "bias": -0.2901,
+          "count": 7
         },
         {
           "bin_label": "50\u201360%",
@@ -355,22 +365,22 @@
         {
           "bin_label": "60\u201370%",
           "bin_mid": 0.65,
-          "mean_pred": 0.6495,
-          "actual_rate": 1.0,
-          "ci_low": 1.0,
+          "mean_pred": 0.6551,
+          "actual_rate": 0.75,
+          "ci_low": 0.25,
           "ci_high": 1.0,
-          "bias": 0.3505,
-          "count": 2
+          "bias": 0.0949,
+          "count": 4
         },
         {
           "bin_label": "70\u201380%",
           "bin_mid": 0.75,
-          "mean_pred": 0.745,
+          "mean_pred": 0.7492,
           "actual_rate": 1.0,
           "ci_low": 1.0,
           "ci_high": 1.0,
-          "bias": 0.255,
-          "count": 1
+          "bias": 0.2508,
+          "count": 2
         },
         {
           "bin_label": "80\u201390%",
@@ -385,45 +395,45 @@
         {
           "bin_label": "90\u2013100%",
           "bin_mid": 0.95,
-          "mean_pred": 0.9834,
+          "mean_pred": 0.9831,
           "actual_rate": 1.0,
           "ci_low": 1.0,
           "ci_high": 1.0,
-          "bias": 0.0166,
-          "count": 28
+          "bias": 0.0169,
+          "count": 32
         }
       ]
     },
     "6h": {
-      "n_markets": 235,
-      "brier": 0.0206,
-      "brier_ci_low": 0.0113,
-      "brier_ci_high": 0.0313,
-      "baseline_brier": 0.1495,
-      "brier_skill_score": 0.8621,
-      "log_loss": 0.0651,
-      "mean_pred": 0.1842,
-      "base_rate": 0.183,
+      "n_markets": 268,
+      "brier": 0.0194,
+      "brier_ci_low": 0.0111,
+      "brier_ci_high": 0.0298,
+      "baseline_brier": 0.1494,
+      "brier_skill_score": 0.8702,
+      "log_loss": 0.0629,
+      "mean_pred": 0.1846,
+      "base_rate": 0.1828,
       "reliability": [
         {
           "bin_label": "0\u201310%",
           "bin_mid": 0.05,
-          "mean_pred": 0.0056,
+          "mean_pred": 0.0057,
           "actual_rate": 0.0,
           "ci_low": 0.0,
           "ci_high": 0.0,
-          "bias": -0.0056,
-          "count": 181
+          "bias": -0.0057,
+          "count": 206
         },
         {
           "bin_label": "10\u201320%",
           "bin_mid": 0.15,
-          "mean_pred": 0.155,
-          "actual_rate": 0.5,
+          "mean_pred": 0.1665,
+          "actual_rate": 0.3333,
           "ci_low": 0.0,
           "ci_high": 1.0,
-          "bias": 0.345,
-          "count": 2
+          "bias": 0.1668,
+          "count": 3
         },
         {
           "bin_label": "20\u201330%",
@@ -438,12 +448,12 @@
         {
           "bin_label": "30\u201340%",
           "bin_mid": 0.35,
-          "mean_pred": 0.3637,
+          "mean_pred": 0.3715,
           "actual_rate": 0.0,
           "ci_low": 0.0,
           "ci_high": 0.0,
-          "bias": -0.3637,
-          "count": 3
+          "bias": -0.3715,
+          "count": 4
         },
         {
           "bin_label": "40\u201350%",
@@ -468,22 +478,22 @@
         {
           "bin_label": "60\u201370%",
           "bin_mid": 0.65,
-          "mean_pred": 0.6815,
+          "mean_pred": 0.6857,
           "actual_rate": 1.0,
           "ci_low": 1.0,
           "ci_high": 1.0,
-          "bias": 0.3185,
-          "count": 1
+          "bias": 0.3143,
+          "count": 2
         },
         {
           "bin_label": "70\u201380%",
           "bin_mid": 0.75,
-          "mean_pred": 0.787,
-          "actual_rate": 0.0,
+          "mean_pred": 0.7725,
+          "actual_rate": 0.5,
           "ci_low": 0.0,
-          "ci_high": 0.0,
-          "bias": -0.787,
-          "count": 1
+          "ci_high": 1.0,
+          "bias": -0.2725,
+          "count": 2
         },
         {
           "bin_label": "80\u201390%",
@@ -498,12 +508,12 @@
         {
           "bin_label": "90\u2013100%",
           "bin_mid": 0.95,
-          "mean_pred": 0.9893,
+          "mean_pred": 0.9898,
           "actual_rate": 1.0,
           "ci_low": 1.0,
           "ci_high": 1.0,
-          "bias": 0.0107,
-          "count": 32
+          "bias": 0.0102,
+          "count": 36
         }
       ]
     }
@@ -513,8 +523,8 @@
       "category": "finance",
       "n_markets": 40,
       "brier": 0.0133,
-      "brier_ci_low": 0.0017,
-      "brier_ci_high": 0.0288,
+      "brier_ci_low": 0.0019,
+      "brier_ci_high": 0.0295,
       "baseline_brier": 0.1875,
       "brier_skill_score": 0.9293,
       "log_loss": 0.0578,
@@ -525,8 +535,8 @@
       "category": "news",
       "n_markets": 19,
       "brier": 0.0137,
-      "brier_ci_low": 0.0003,
-      "brier_ci_high": 0.0379,
+      "brier_ci_low": 0.0001,
+      "brier_ci_high": 0.038,
       "baseline_brier": 0.0499,
       "brier_skill_score": 0.7258,
       "log_loss": 0.0542,
@@ -535,22 +545,22 @@
     },
     {
       "category": "sports",
-      "n_markets": 89,
-      "brier": 0.0143,
-      "brier_ci_low": 0.0031,
-      "brier_ci_high": 0.0304,
-      "baseline_brier": 0.0326,
-      "brier_skill_score": 0.5605,
-      "log_loss": 0.0518,
-      "mean_pred": 0.0387,
-      "base_rate": 0.0337
+      "n_markets": 108,
+      "brier": 0.0151,
+      "brier_ci_low": 0.0048,
+      "brier_ci_high": 0.0301,
+      "baseline_brier": 0.0442,
+      "brier_skill_score": 0.6584,
+      "log_loss": 0.056,
+      "mean_pred": 0.0522,
+      "base_rate": 0.0463
     },
     {
       "category": "crypto",
       "n_markets": 15,
       "brier": 0.0319,
       "brier_ci_low": 0.0004,
-      "brier_ci_high": 0.0885,
+      "brier_ci_high": 0.0867,
       "baseline_brier": 0.0622,
       "brier_skill_score": 0.4879,
       "log_loss": 0.0993,
@@ -559,38 +569,38 @@
     },
     {
       "category": "politics",
-      "n_markets": 65,
-      "brier": 0.1705,
-      "brier_ci_low": 0.1005,
-      "brier_ci_high": 0.2463,
-      "baseline_brier": 0.2329,
-      "brier_skill_score": 0.2678,
-      "log_loss": 0.5159,
-      "mean_pred": 0.2218,
-      "base_rate": 0.3692
+      "n_markets": 79,
+      "brier": 0.1518,
+      "brier_ci_low": 0.09,
+      "brier_ci_high": 0.2145,
+      "baseline_brier": 0.2288,
+      "brier_skill_score": 0.3367,
+      "log_loss": 0.4585,
+      "mean_pred": 0.2337,
+      "base_rate": 0.3544
     }
   ],
   "by_volume_tier": [
     {
       "volume_tier": "tier_1_mega",
-      "n_markets": 229,
-      "brier": 0.0601,
+      "n_markets": 262,
+      "brier": 0.0573,
       "brier_ci_low": 0.0366,
-      "brier_ci_high": 0.0837,
-      "baseline_brier": 0.1442,
-      "brier_skill_score": 0.5831,
-      "log_loss": 0.1897,
-      "mean_pred": 0.1366,
-      "base_rate": 0.1747
+      "brier_ci_high": 0.078,
+      "baseline_brier": 0.1447,
+      "brier_skill_score": 0.6039,
+      "log_loss": 0.1815,
+      "mean_pred": 0.1432,
+      "base_rate": 0.1756
     }
   ],
   "favorite_longshot_bias": {
     "horizon": "7d",
-    "longshots_n": 187,
-    "longshots_mean_pred": 0.0177,
-    "longshots_actual_rate": 0.0374,
-    "favorites_n": 16,
-    "favorites_mean_pred": 0.9395,
+    "longshots_n": 210,
+    "longshots_mean_pred": 0.0167,
+    "longshots_actual_rate": 0.0333,
+    "favorites_n": 20,
+    "favorites_mean_pred": 0.9281,
     "favorites_actual_rate": 1.0
   },
   "biggest_misses": [
@@ -730,6 +740,15 @@
       "volume_usd": 50991003.2
     },
     {
+      "market_id": "529312",
+      "question": "Yoon out as president of South Korea before May?",
+      "category": "politics",
+      "price": 0.355,
+      "resolved_outcome": 1,
+      "sq_error": 0.416,
+      "volume_usd": 40212917.3
+    },
+    {
       "market_id": "512600",
       "question": "Will Bitcoin hit $100k in November?",
       "category": "crypto",
@@ -737,6 +756,15 @@
       "resolved_outcome": 0,
       "sq_error": 0.4096,
       "volume_usd": 28587434.43
+    },
+    {
+      "market_id": "514139",
+      "question": "Will Rafa\u0142 Trzaskowski be the next President of Poland?",
+      "category": "politics",
+      "price": 0.615,
+      "resolved_outcome": 0,
+      "sq_error": 0.3782,
+      "volume_usd": 40863065.3
     },
     {
       "market_id": "502571",
@@ -755,24 +783,6 @@
       "resolved_outcome": 1,
       "sq_error": 0.2256,
       "volume_usd": 42158279.48
-    },
-    {
-      "market_id": "812010",
-      "question": "Will Eleven die in \"Stranger Things: Season 5\"?",
-      "category": "news",
-      "price": 0.455,
-      "resolved_outcome": 0,
-      "sq_error": 0.207,
-      "volume_usd": 80824835.0
-    },
-    {
-      "market_id": "2252244",
-      "question": "Will there be no change in Fed interest rates after the September 2026 meeting?",
-      "category": "finance",
-      "price": 0.455,
-      "resolved_outcome": 0,
-      "sq_error": 0.207,
-      "volume_usd": 56435144.72
     }
   ]
 }
