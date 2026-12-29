@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-28T22:33:30.184417+00:00",
+  "updated_at_utc": "2026-12-29T07:15:21.425785+00:00",
   "bullets": [
-    "Crowd calibration (7d out, n=190): Brier 0.0571 vs 0.1365 base-rate baseline (skill +0.582).",
+    "Crowd calibration (7d out, n=229): Brier 0.0601 vs 0.1442 base-rate baseline (skill +0.583).",
     "Top recent shock: \"Will Google have the best AI model at the end of December 2026?\" moved -60.5 pp (NEWS_CATALYST).",
-    "Tracked 990 abnormal probability shocks across active and resolved history.",
-    "Spread-aware longshot fade (63 OOS trades, 2.0\u00a2 spread) does not survive costs (net -0.0520/share)."
+    "Tracked 1,114 abnormal probability shocks across active and resolved history.",
+    "Spread-aware longshot fade (72 OOS trades, 2.0\u00a2 spread) does not survive costs (net -0.0588/share)."
   ]
 }
