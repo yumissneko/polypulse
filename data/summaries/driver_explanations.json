@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-29T20:01:37.409908+00:00",
+  "updated_at_utc": "2026-12-30T06:37:45.541231+00:00",
   "items": [
     {
       "shock_id": "2431412_1797364800",
@@ -100,6 +100,40 @@
           "title": "Air Force tankers land in Florida as Trump weighs military action against Cuba - Miami Herald",
           "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTkp3eWl4bC1nYXA3Q2NFcGo4b3hQMjNYOUg0MnlidDZZZFlQOFZwckNzV2hkenhjU05obkVjZUNMVjBVWUR6NmVVaG1ydWVYemRla1NnRDFabk9xeVg2RFBPdklucWIyQV9KRm51WWFwZmtiNGtCLTgyZ3c3V2s5ODdnVkZ2bHM4Q0owMVN6LTfSAZABQVVfeXFMUDRsQnZQTFNvS2oyM0dmWmFGdUhDUEoya1FXdC1ybXhmZFB4ZFZwd25SaDRMQ0VzZmRVN2NNUDRXd1NHbGxnVHdvbnVua3IxcWVXSEVTV1hvTFF2cUl5SzBwbjdRMTNIVmpoTWpRUG1tVklhVDJlb0s4YjA1OUp0OWlYN3BsajV6bGtUNHRUcVlR?oc=5",
           "published": "Sat, 26 Dec 2026 15:46:07 GMT"
+        }
+      ]
+    },
+    {
+      "shock_id": "690683_1798142100",
+      "market_id": "690683",
+      "question": "Will Variational launch a token by December 31, 2026?",
+      "category": "news",
+      "source": "active",
+      "timestamp_utc": "2026-12-24T19:55:00+00:00",
+      "price_before": 0.34,
+      "price_after": 0.5325,
+      "delta_pp": 19.25,
+      "volume_usd": 3357946.36,
+      "liquidity_usd": 145202.17,
+      "driver_tag": "NEWS_CATALYST",
+      "explanation": "Repriced up 19.2 pp alongside active news coverage (3 recent headline(s) matched).",
+      "narrator": "rule_based",
+      "search_query": "Variational launch token",
+      "headlines": [
+        {
+          "title": "Variational Sets Jan. 20 Launch for VAR Token on Arc - The Defiant",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZHpNSjlSSUtnLXNyODdRdGE3T25WbGdld1VGbDgwdFBFbWptbGMwNGxwRGM4a1pMVnlvZFBKaXZydzVkRlloY2ZueWtVdTE4a2tNMkQ3ZEdJYkJKcmlSZ0xHRUtVbjJVOG0tcEJxLWFaT1gxdDBXelR4U2ZIVHpRR2VNd2RLUFJrV1FWcmR3?oc=5",
+          "published": "Sun, 27 Dec 2026 12:56:10 GMT"
+        },
+        {
+          "title": "Variational to Launch VAR Token on Arc on January 20, 2027 - TradingView",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTkxsWTRNaWRnQko4cm1DT0R1OHlqczJJTnFmNzVVQjBQRUotT1E5X0lFMlN5dHBYR3NscWxsNFdna0x2cGZEV2cyZHUwRHpuSE02N0J1QTRVcWhlZDlUZDF1bDlLMDg0OFJqMnIxQ0pPb0NxM3NObnBySk5xaVVZTUpKQXFJajUxNlNzTDl6UnZrcFpOOEF0NV8wckFnbzNtam54LXdkUTJDTmhXTERVQnNmei16LXJpeWV5dg?oc=5",
+          "published": "Sun, 27 Dec 2026 05:10:00 GMT"
+        },
+        {
+          "title": "Variational to launch VAR token on January 20, 2027 - Cryptonews.net",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mNW45bm4yRVBtcHJNTGhObUZHMWR5RXk3ZVdVb0pzNm5pREVwcnZJbDB6eFdIWTdKSGJ2djJWbkdYTDFDUHJld0Zldlk0NlBSUmtYX2FRYU8yZw?oc=5",
+          "published": "Fri, 25 Dec 2026 02:41:04 GMT"
         }
       ]
     },
@@ -342,77 +376,42 @@
       ]
     },
     {
-      "shock_id": "716942_1798473000",
-      "market_id": "716942",
-      "question": "Will there be at least 10000 measles cases in the U.S. in 2026?",
+      "shock_id": "690683_1798036500",
+      "market_id": "690683",
+      "question": "Will Variational launch a token by December 31, 2026?",
       "category": "news",
       "source": "active",
-      "timestamp_utc": "2026-12-28T15:50:00+00:00",
-      "price_before": 0.702,
-      "price_after": 0.7965,
-      "delta_pp": 9.45,
-      "volume_usd": 6703456.22,
-      "liquidity_usd": 4361.94,
-      "driver_tag": "THIN_LIQUIDITY",
-      "explanation": "Sharp +9.5 pp move on thin liquidity ($4,362, spread 0.028); moderate flow can move implied odds disproportionately.",
-      "narrator": "rule_based",
-      "search_query": "there least 10000 measles cases",
-      "headlines": [
-        {
-          "title": "Arizona has had 345 measles cases since 2025 - KOLD",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZU4tLU9hUzJhcHBESE5fNlFpeVRXUFdlcXJQMmRpaXFkaFFSazlRUlZuREFPQXM5WnFXV1RSalFDb0pOemh2WnJoT1pqVGJUMC1SUnl6WlNUaVJwbXkxN0tpN01ZQWlzaF9RUGRwVVdkV20tRDVyTGVUSnR1b0oyUnl6SQ?oc=5",
-          "published": "Mon, 28 Dec 2026 20:04:00 GMT"
-        },
-        {
-          "title": "CDC unveils plan to regain measles elimination status amid rising cases - NPR",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSmtyY1M2WXlTMDM4VzFVRko4TVFwclQ2VEFsdzhKS205MFNDQkdsSEZvNGJIQ2JnX0ptMjVUc3B5aDBnNVBlXzJLTHhRSkNZQWxIV0I0Y1RrZmFLM0hYUFlCSUkxWDQ3akdYT2NrZzdOazEwcUxMUFRsYldQUlFFOWV6RHpBRVE0VEQyX2ZEZmI5WUI0c3VlTnZDZ1hzTXdwZmJjMmY1QVE3WVowU1ZsQkZWSE1zdWs?oc=5",
-          "published": "Tue, 22 Dec 2026 23:17:45 GMT"
-        },
-        {
-          "title": "Measles cases near 10,000 in U.S. in 2026, and concerns rise with holidays - Chief Healthcare Executive",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZXBrckJ2eTFTaFh2NDU3bjcyUWRaM3NLWFF2YWxhN1djNndqc25zOGJiMjZWWE9QT3lOVjBqRHdxVVJhT0Y4ZFNybzV1ellYbk9tNHRrTi1lcURjcXdGSExMQ0ZJWVNXV0FnVjZ4UzFYNUF5QzBLZWZtamtONklzd184bkxNdzZ0a0JiYWVWR2dhTzA4TnZLVjVINHp1cmJMSEJCOEdJNzUzbnZZOUlYRWZfVnZCQXBNWlE?oc=5",
-          "published": "Wed, 23 Dec 2026 08:36:47 GMT"
-        }
-      ]
-    },
-    {
-      "shock_id": "2431414_1798158600",
-      "market_id": "2431414",
-      "question": "Will OpenAI have the best AI model at the end of December 2026?",
-      "category": "tech",
-      "source": "active",
-      "timestamp_utc": "2026-12-25T00:30:00+00:00",
-      "price_before": 0.833,
-      "price_after": 0.9205,
-      "delta_pp": 8.75,
-      "volume_usd": 1547203.85,
-      "liquidity_usd": 18011.13,
+      "timestamp_utc": "2026-12-23T14:35:00+00:00",
+      "price_before": 0.2945,
+      "price_after": 0.1975,
+      "delta_pp": -9.7,
+      "volume_usd": 3357946.36,
+      "liquidity_usd": 145202.17,
       "driver_tag": "NEWS_CATALYST",
-      "explanation": "Repriced up 8.8 pp alongside active news coverage (3 recent headline(s) matched).",
+      "explanation": "Repriced down 9.7 pp alongside active news coverage (3 recent headline(s) matched).",
       "narrator": "rule_based",
-      "search_query": "OpenAI best model",
+      "search_query": "Variational launch token",
       "headlines": [
         {
-          "title": "OpenAI resumes testing AI model whose agents created 'daughter,' held wedding - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSE9yS0Q3RlF6TzFzbnBOMEZGMWhSYXgxeTVEYjMyMUdQUDVOUnN6elc0ejJSRjJ5RE01VXRlTjRtbFR2TVF5QzNRbm9lWjg3MG4xRDB4cm5Jb09qT2h3UzRlUkJtTFo2alJqYjNCdDFnTHpxWUtIVkJ4LWZjT2I1UEFhTzh4V0t0a0IxWFNRTml3emRodW9qMTNxQ25ETUl2TjJPYjcwY3pybVBQTTlfbmJJQXRNSzdQNlZHQ3JyZ1FGQmtCVlJnSXppREt1VFk?oc=5",
-          "published": "Thu, 24 Dec 2026 15:54:32 GMT"
+          "title": "Variational Sets Jan. 20 Launch for VAR Token on Arc - The Defiant",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZHpNSjlSSUtnLXNyODdRdGE3T25WbGdld1VGbDgwdFBFbWptbGMwNGxwRGM4a1pMVnlvZFBKaXZydzVkRlloY2ZueWtVdTE4a2tNMkQ3ZEdJYkJKcmlSZ0xHRUtVbjJVOG0tcEJxLWFaT1gxdDBXelR4U2ZIVHpRR2VNd2RLUFJrV1FWcmR3?oc=5",
+          "published": "Sun, 27 Dec 2026 12:56:10 GMT"
         },
         {
-          "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak - OpenAI",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHQktmdDhocEszSDlCc0tFUXZ5R3RlOHF6X0dKamVDTjhnbzBmUGZJb1ZFSHI5TGZ2S0pibUZNSEVmclFLSDI0dDBuUEpDSjdkNlVMSHJaUnFUazZHTkk1Ng?oc=5",
-          "published": "Mon, 21 Dec 2026 20:37:25 GMT"
+          "title": "Variational to Launch VAR Token on Arc on January 20, 2027 - TradingView",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTkxsWTRNaWRnQko4cm1DT0R1OHlqczJJTnFmNzVVQjBQRUotT1E5X0lFMlN5dHBYR3NscWxsNFdna0x2cGZEV2cyZHUwRHpuSE02N0J1QTRVcWhlZDlUZDF1bDlLMDg0OFJqMnIxQ0pPb0NxM3NObnBySk5xaVVZTUpKQXFJajUxNlNzTDl6UnZrcFpOOEF0NV8wckFnbzNtam54LXdkUTJDTmhXTERVQnNmei16LXJpeWV5dg?oc=5",
+          "published": "Sun, 27 Dec 2026 05:10:00 GMT"
         },
         {
-          "title": "Best of 2026: SpaceXAI\u2019s Grok 4.5 Undercuts Anthropic and OpenAI on Coding Agent Pricing - DevOps.com",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcFBYZEZhQW11bUNtTlVUbUowRVFrSUdjYkFhX2huNVRxOUI0YnMybXVza0RVMlc2ZWZPZTFFcnFrWXFUWXdKcFVZYURWdHhOZ3dlTjN6Wl9hVDN0UWJyX2wwR3RxZFY1bUE0MW5lbHFiOFlucE9CNDV1YUo4bDdUQi16ZW11ODVZdFZIUmFkeGJ2Um14cUFNbXVXM3h2OUpXeHFnbGhrZTE?oc=5",
-          "published": "Sun, 27 Dec 2026 20:18:38 GMT"
+          "title": "Variational to launch VAR token on January 20, 2027 - Cryptonews.net",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mNW45bm4yRVBtcHJNTGhObUZHMWR5RXk3ZVdVb0pzNm5pREVwcnZJbDB6eFdIWTdKSGJ2djJWbkdYTDFDUHJld0Zldlk0NlBSUmtYX2FRYU8yZw?oc=5",
+          "published": "Fri, 25 Dec 2026 02:41:04 GMT"
         }
       ]
     }
   ],
   "driver_counts": {
-    "NEWS_CATALYST": 6,
-    "CROSS_MARKET_MOVE": 5,
-    "THIN_LIQUIDITY": 1
+    "NEWS_CATALYST": 7,
+    "CROSS_MARKET_MOVE": 5
   }
 }

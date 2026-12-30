@@ -1,7 +1,7 @@
 {
   "structure": {
     "total_markets": 1000,
-    "total_volume_usd": 35508013406.65,
+    "total_volume_usd": 35510025460.03,
     "volume_gini": 0.5688,
     "top_10pct_volume_share": 0.4337,
     "category_breakdown": [
@@ -9,15 +9,15 @@
         "category": "politics",
         "markets": 390,
         "active": 222,
-        "total_volume_usd": 14736938127.22708,
-        "median_volume_usd": 19776170.797503,
+        "total_volume_usd": 14738042882.691238,
+        "median_volume_usd": 19777396.6556415,
         "volume_share": 0.415
       },
       {
         "category": "sports",
         "markets": 271,
         "active": 65,
-        "total_volume_usd": 11362956534.921053,
+        "total_volume_usd": 11362961966.002995,
         "median_volume_usd": 27745325.144072264,
         "volume_share": 0.32
       },
@@ -25,7 +25,7 @@
         "category": "finance",
         "markets": 120,
         "active": 26,
-        "total_volume_usd": 4530397839.731491,
+        "total_volume_usd": 4530716112.423683,
         "median_volume_usd": 25565393.932416506,
         "volume_share": 0.1276
       },
@@ -33,34 +33,34 @@
         "category": "news",
         "markets": 168,
         "active": 53,
-        "total_volume_usd": 3875516149.956536,
-        "median_volume_usd": 19918108.39097987,
-        "volume_share": 0.1091
+        "total_volume_usd": 3875940013.382567,
+        "median_volume_usd": 19918119.72097987,
+        "volume_share": 0.1092
       },
       {
         "category": "crypto",
         "markets": 41,
         "active": 26,
-        "total_volume_usd": 834580854.5724946,
-        "median_volume_usd": 5870901.701551,
+        "total_volume_usd": 834740181.2894006,
+        "median_volume_usd": 5873279.031551,
         "volume_share": 0.0235
       },
       {
         "category": "tech",
         "markets": 10,
         "active": 8,
-        "total_volume_usd": 167623900.239494,
+        "total_volume_usd": 167624304.239494,
         "median_volume_usd": 2122159.1936875,
         "volume_share": 0.0047
       }
     ],
     "liquidity_efficiency": {
-      "n_quotes": 180,
+      "n_quotes": 244,
       "median_spread": 0.001,
-      "mean_spread": 0.00296,
-      "median_depth_usd": 5207765.86,
-      "spearman_r_logvol_vs_spread": -0.2555,
-      "p_value": 0.000537
+      "mean_spread": 0.00297,
+      "median_depth_usd": 7484187.27,
+      "spearman_r_logvol_vs_spread": -0.2038,
+      "p_value": 0.001368
     }
   },
   "primary_horizon": "7d",
@@ -68,8 +68,8 @@
     "30d": {
       "n_markets": 249,
       "brier": 0.073,
-      "brier_ci_low": 0.0518,
-      "brier_ci_high": 0.0966,
+      "brier_ci_low": 0.0522,
+      "brier_ci_high": 0.0959,
       "baseline_brier": 0.1348,
       "brier_skill_score": 0.4589,
       "log_loss": 0.2229,
@@ -101,7 +101,7 @@
           "bin_mid": 0.25,
           "mean_pred": 0.2408,
           "actual_rate": 0.3529,
-          "ci_low": 0.1765,
+          "ci_low": 0.1176,
           "ci_high": 0.5882,
           "bias": 0.1122,
           "count": 17
@@ -123,7 +123,7 @@
           "actual_rate": 0.6667,
           "ci_low": 0.3333,
           "ci_high": 1.0,
-          "bias": 0.2127,
+          "bias": 0.2128,
           "count": 6
         },
         {
@@ -152,7 +152,7 @@
           "mean_pred": 0.7411,
           "actual_rate": 0.625,
           "ci_low": 0.25,
-          "ci_high": 1.0,
+          "ci_high": 0.875,
           "bias": -0.1161,
           "count": 8
         },
@@ -181,8 +181,8 @@
     "7d": {
       "n_markets": 262,
       "brier": 0.0573,
-      "brier_ci_low": 0.0366,
-      "brier_ci_high": 0.078,
+      "brier_ci_low": 0.0372,
+      "brier_ci_high": 0.0782,
       "baseline_brier": 0.1447,
       "brier_skill_score": 0.6039,
       "log_loss": 0.1815,
@@ -195,7 +195,7 @@
           "mean_pred": 0.0102,
           "actual_rate": 0.0249,
           "ci_low": 0.005,
-          "ci_high": 0.0498,
+          "ci_high": 0.0448,
           "bias": 0.0147,
           "count": 201
         },
@@ -215,7 +215,7 @@
           "mean_pred": 0.2343,
           "actual_rate": 0.625,
           "ci_low": 0.25,
-          "ci_high": 1.0,
+          "ci_high": 0.875,
           "bias": 0.3907,
           "count": 8
         },
@@ -295,7 +295,7 @@
       "n_markets": 268,
       "brier": 0.0305,
       "brier_ci_low": 0.0178,
-      "brier_ci_high": 0.0467,
+      "brier_ci_high": 0.0449,
       "baseline_brier": 0.147,
       "brier_skill_score": 0.7926,
       "log_loss": 0.1009,
@@ -407,8 +407,8 @@
     "6h": {
       "n_markets": 268,
       "brier": 0.0194,
-      "brier_ci_low": 0.0111,
-      "brier_ci_high": 0.0298,
+      "brier_ci_low": 0.0114,
+      "brier_ci_high": 0.03,
       "baseline_brier": 0.1494,
       "brier_skill_score": 0.8702,
       "log_loss": 0.0629,
@@ -523,8 +523,8 @@
       "category": "finance",
       "n_markets": 40,
       "brier": 0.0133,
-      "brier_ci_low": 0.0019,
-      "brier_ci_high": 0.0295,
+      "brier_ci_low": 0.0016,
+      "brier_ci_high": 0.0293,
       "baseline_brier": 0.1875,
       "brier_skill_score": 0.9293,
       "log_loss": 0.0578,
@@ -536,7 +536,7 @@
       "n_markets": 19,
       "brier": 0.0137,
       "brier_ci_low": 0.0001,
-      "brier_ci_high": 0.038,
+      "brier_ci_high": 0.0355,
       "baseline_brier": 0.0499,
       "brier_skill_score": 0.7258,
       "log_loss": 0.0542,
@@ -547,8 +547,8 @@
       "category": "sports",
       "n_markets": 108,
       "brier": 0.0151,
-      "brier_ci_low": 0.0048,
-      "brier_ci_high": 0.0301,
+      "brier_ci_low": 0.005,
+      "brier_ci_high": 0.0312,
       "baseline_brier": 0.0442,
       "brier_skill_score": 0.6584,
       "log_loss": 0.056,
@@ -560,7 +560,7 @@
       "n_markets": 15,
       "brier": 0.0319,
       "brier_ci_low": 0.0004,
-      "brier_ci_high": 0.0867,
+      "brier_ci_high": 0.0883,
       "baseline_brier": 0.0622,
       "brier_skill_score": 0.4879,
       "log_loss": 0.0993,
@@ -571,8 +571,8 @@
       "category": "politics",
       "n_markets": 79,
       "brier": 0.1518,
-      "brier_ci_low": 0.09,
-      "brier_ci_high": 0.2145,
+      "brier_ci_low": 0.0927,
+      "brier_ci_high": 0.2152,
       "baseline_brier": 0.2288,
       "brier_skill_score": 0.3367,
       "log_loss": 0.4585,
@@ -585,8 +585,8 @@
       "volume_tier": "tier_1_mega",
       "n_markets": 262,
       "brier": 0.0573,
-      "brier_ci_low": 0.0366,
-      "brier_ci_high": 0.078,
+      "brier_ci_low": 0.0372,
+      "brier_ci_high": 0.0782,
       "baseline_brier": 0.1447,
       "brier_skill_score": 0.6039,
       "log_loss": 0.1815,
@@ -668,15 +668,6 @@
       "volume_usd": 49036513.61
     },
     {
-      "market_id": "916732",
-      "question": "Khamenei out as Supreme Leader of Iran by March 31?",
-      "category": "politics",
-      "price": 0.205,
-      "resolved_outcome": 1,
-      "sq_error": 0.632,
-      "volume_usd": 63238697.72
-    },
-    {
       "market_id": "601819",
       "question": "Will Luiz In\u00e1cio Lula da Silva win the 2026 Brazilian presidential election?",
       "category": "politics",
@@ -684,6 +675,15 @@
       "resolved_outcome": 1,
       "sq_error": 0.632,
       "volume_usd": 48514562.18
+    },
+    {
+      "market_id": "916732",
+      "question": "Khamenei out as Supreme Leader of Iran by March 31?",
+      "category": "politics",
+      "price": 0.205,
+      "resolved_outcome": 1,
+      "sq_error": 0.632,
+      "volume_usd": 63238697.72
     },
     {
       "market_id": "558934",
