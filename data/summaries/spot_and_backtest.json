@@ -5,276 +5,276 @@
       "question": "Will Satoshi move any Bitcoin in 2026?",
       "ticker": "BTC-USD",
       "ticker_label": "Bitcoin (BTC-USD)",
-      "n_hours": 767,
+      "n_hours": 780,
       "peak_lag": {
         "lag_hours": -10,
-        "corr": -0.1385,
-        "n_obs": 756
+        "corr": -0.1383,
+        "n_obs": 769
       },
       "lags": [
         {
           "lag_hours": -12,
-          "corr": 0.0011,
-          "n_obs": 754
+          "corr": 0.0003,
+          "n_obs": 767
         },
         {
           "lag_hours": -11,
-          "corr": -0.0048,
-          "n_obs": 755
+          "corr": -0.0044,
+          "n_obs": 768
         },
         {
           "lag_hours": -10,
-          "corr": -0.1385,
-          "n_obs": 756
+          "corr": -0.1383,
+          "n_obs": 769
         },
         {
           "lag_hours": -9,
-          "corr": 0.0524,
-          "n_obs": 757
+          "corr": 0.0525,
+          "n_obs": 770
         },
         {
           "lag_hours": -8,
-          "corr": -0.031,
-          "n_obs": 758
+          "corr": -0.0302,
+          "n_obs": 771
         },
         {
           "lag_hours": -7,
-          "corr": -0.0435,
-          "n_obs": 759
+          "corr": -0.044,
+          "n_obs": 772
         },
         {
           "lag_hours": -6,
-          "corr": -0.0176,
-          "n_obs": 760
+          "corr": -0.0187,
+          "n_obs": 773
         },
         {
           "lag_hours": -5,
-          "corr": 0.0384,
-          "n_obs": 761
+          "corr": 0.0388,
+          "n_obs": 774
         },
         {
           "lag_hours": -4,
-          "corr": 0.0393,
-          "n_obs": 762
+          "corr": 0.0389,
+          "n_obs": 775
         },
         {
           "lag_hours": -3,
-          "corr": -0.032,
-          "n_obs": 763
+          "corr": -0.0313,
+          "n_obs": 776
         },
         {
           "lag_hours": -2,
-          "corr": 0.0326,
-          "n_obs": 764
+          "corr": 0.0337,
+          "n_obs": 777
         },
         {
           "lag_hours": -1,
-          "corr": -0.0578,
-          "n_obs": 765
+          "corr": -0.0599,
+          "n_obs": 778
         },
         {
           "lag_hours": 0,
-          "corr": -0.1192,
-          "n_obs": 766
+          "corr": -0.1181,
+          "n_obs": 779
         },
         {
           "lag_hours": 1,
-          "corr": -0.0318,
-          "n_obs": 765
+          "corr": -0.0327,
+          "n_obs": 778
         },
         {
           "lag_hours": 2,
-          "corr": 0.0346,
-          "n_obs": 764
+          "corr": 0.0355,
+          "n_obs": 777
         },
         {
           "lag_hours": 3,
-          "corr": 0.0328,
-          "n_obs": 763
+          "corr": 0.0333,
+          "n_obs": 776
         },
         {
           "lag_hours": 4,
-          "corr": 0.0072,
-          "n_obs": 762
+          "corr": 0.0058,
+          "n_obs": 775
         },
         {
           "lag_hours": 5,
-          "corr": -0.0268,
-          "n_obs": 761
+          "corr": -0.0259,
+          "n_obs": 774
         },
         {
           "lag_hours": 6,
-          "corr": 0.0332,
-          "n_obs": 760
+          "corr": 0.0315,
+          "n_obs": 773
         },
         {
           "lag_hours": 7,
-          "corr": -0.1113,
-          "n_obs": 759
+          "corr": -0.1109,
+          "n_obs": 772
         },
         {
           "lag_hours": 8,
-          "corr": 0.1043,
-          "n_obs": 758
+          "corr": 0.1054,
+          "n_obs": 771
         },
         {
           "lag_hours": 9,
-          "corr": -0.0617,
-          "n_obs": 757
+          "corr": -0.0625,
+          "n_obs": 770
         },
         {
           "lag_hours": 10,
-          "corr": -0.1265,
-          "n_obs": 756
+          "corr": -0.1258,
+          "n_obs": 769
         },
         {
           "lag_hours": 11,
-          "corr": 0.0172,
-          "n_obs": 755
+          "corr": 0.0176,
+          "n_obs": 768
         },
         {
           "lag_hours": 12,
-          "corr": -0.1235,
-          "n_obs": 754
+          "corr": -0.1251,
+          "n_obs": 767
         }
       ]
     },
     {
-      "market_id": "701554",
-      "question": "Will Ethereum dip to $800 by December 31, 2026?",
+      "market_id": "701553",
+      "question": "Will Ethereum dip to $1,000 by December 31, 2026?",
       "ticker": "ETH-USD",
       "ticker_label": "Ethereum (ETH-USD)",
-      "n_hours": 720,
+      "n_hours": 169,
       "peak_lag": {
-        "lag_hours": 1,
-        "corr": -0.4699,
-        "n_obs": 718
+        "lag_hours": 0,
+        "corr": -0.244,
+        "n_obs": 168
       },
       "lags": [
         {
           "lag_hours": -12,
-          "corr": 0.0098,
-          "n_obs": 707
+          "corr": -0.1448,
+          "n_obs": 156
         },
         {
           "lag_hours": -11,
-          "corr": -0.0068,
-          "n_obs": 708
+          "corr": -0.0543,
+          "n_obs": 157
         },
         {
           "lag_hours": -10,
-          "corr": 0.0118,
-          "n_obs": 709
+          "corr": 0.0507,
+          "n_obs": 158
         },
         {
           "lag_hours": -9,
-          "corr": -0.0486,
-          "n_obs": 710
+          "corr": 0.0214,
+          "n_obs": 159
         },
         {
           "lag_hours": -8,
-          "corr": 0.0412,
-          "n_obs": 711
+          "corr": -0.0511,
+          "n_obs": 160
         },
         {
           "lag_hours": -7,
-          "corr": -0.0552,
-          "n_obs": 712
+          "corr": -0.0803,
+          "n_obs": 161
         },
         {
           "lag_hours": -6,
-          "corr": -0.0422,
-          "n_obs": 713
+          "corr": -0.0038,
+          "n_obs": 162
         },
         {
           "lag_hours": -5,
-          "corr": 0.0706,
-          "n_obs": 714
+          "corr": 0.1236,
+          "n_obs": 163
         },
         {
           "lag_hours": -4,
-          "corr": 0.1498,
-          "n_obs": 715
+          "corr": 0.1128,
+          "n_obs": 164
         },
         {
           "lag_hours": -3,
-          "corr": 0.0002,
-          "n_obs": 716
+          "corr": 0.0672,
+          "n_obs": 165
         },
         {
           "lag_hours": -2,
-          "corr": -0.0583,
-          "n_obs": 717
+          "corr": 0.0508,
+          "n_obs": 166
         },
         {
           "lag_hours": -1,
-          "corr": 0.0393,
-          "n_obs": 718
+          "corr": -0.0503,
+          "n_obs": 167
         },
         {
           "lag_hours": 0,
-          "corr": -0.1686,
-          "n_obs": 719
+          "corr": -0.244,
+          "n_obs": 168
         },
         {
           "lag_hours": 1,
-          "corr": -0.4699,
-          "n_obs": 718
+          "corr": -0.1681,
+          "n_obs": 167
         },
         {
           "lag_hours": 2,
-          "corr": 0.0589,
-          "n_obs": 717
+          "corr": -0.0696,
+          "n_obs": 166
         },
         {
           "lag_hours": 3,
-          "corr": -0.0434,
-          "n_obs": 716
+          "corr": 0.2145,
+          "n_obs": 165
         },
         {
           "lag_hours": 4,
-          "corr": -0.1223,
-          "n_obs": 715
+          "corr": -0.0069,
+          "n_obs": 164
         },
         {
           "lag_hours": 5,
-          "corr": 0.0983,
-          "n_obs": 714
+          "corr": 0.0049,
+          "n_obs": 163
         },
         {
           "lag_hours": 6,
-          "corr": 0.0303,
-          "n_obs": 713
+          "corr": 0.0968,
+          "n_obs": 162
         },
         {
           "lag_hours": 7,
-          "corr": -0.0349,
-          "n_obs": 712
+          "corr": -0.1244,
+          "n_obs": 161
         },
         {
           "lag_hours": 8,
-          "corr": 0.0132,
-          "n_obs": 711
+          "corr": -0.0779,
+          "n_obs": 160
         },
         {
           "lag_hours": 9,
-          "corr": 0.1091,
-          "n_obs": 710
+          "corr": -0.0749,
+          "n_obs": 159
         },
         {
           "lag_hours": 10,
-          "corr": -0.0166,
-          "n_obs": 709
+          "corr": 0.048,
+          "n_obs": 158
         },
         {
           "lag_hours": 11,
-          "corr": -0.0211,
-          "n_obs": 708
+          "corr": 0.0521,
+          "n_obs": 157
         },
         {
           "lag_hours": 12,
-          "corr": -0.0083,
-          "n_obs": 707
+          "corr": -0.0319,
+          "n_obs": 156
         }
       ]
     }

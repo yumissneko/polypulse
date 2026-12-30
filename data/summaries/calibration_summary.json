@@ -1,31 +1,31 @@
 {
   "structure": {
     "total_markets": 1000,
-    "total_volume_usd": 35510025460.03,
-    "volume_gini": 0.5688,
-    "top_10pct_volume_share": 0.4337,
+    "total_volume_usd": 35515099375.16,
+    "volume_gini": 0.5687,
+    "top_10pct_volume_share": 0.4336,
     "category_breakdown": [
       {
         "category": "politics",
         "markets": 390,
         "active": 222,
-        "total_volume_usd": 14738042882.691238,
-        "median_volume_usd": 19777396.6556415,
+        "total_volume_usd": 14740156548.40948,
+        "median_volume_usd": 19779361.7656415,
         "volume_share": 0.415
       },
       {
         "category": "sports",
         "markets": 271,
         "active": 65,
-        "total_volume_usd": 11362961966.002995,
+        "total_volume_usd": 11362970356.144909,
         "median_volume_usd": 27745325.144072264,
-        "volume_share": 0.32
+        "volume_share": 0.3199
       },
       {
         "category": "finance",
         "markets": 120,
         "active": 26,
-        "total_volume_usd": 4530716112.423683,
+        "total_volume_usd": 4532423885.184836,
         "median_volume_usd": 25565393.932416506,
         "volume_share": 0.1276
       },
@@ -33,34 +33,34 @@
         "category": "news",
         "markets": 168,
         "active": 53,
-        "total_volume_usd": 3875940013.382567,
-        "median_volume_usd": 19918119.72097987,
+        "total_volume_usd": 3876981114.1399407,
+        "median_volume_usd": 19940395.375804164,
         "volume_share": 0.1092
       },
       {
         "category": "crypto",
         "markets": 41,
         "active": 26,
-        "total_volume_usd": 834740181.2894006,
-        "median_volume_usd": 5873279.031551,
+        "total_volume_usd": 834942599.0360916,
+        "median_volume_usd": 5874179.031551,
         "volume_share": 0.0235
       },
       {
         "category": "tech",
         "markets": 10,
         "active": 8,
-        "total_volume_usd": 167624304.239494,
+        "total_volume_usd": 167624872.249494,
         "median_volume_usd": 2122159.1936875,
         "volume_share": 0.0047
       }
     ],
     "liquidity_efficiency": {
-      "n_quotes": 244,
+      "n_quotes": 249,
       "median_spread": 0.001,
-      "mean_spread": 0.00297,
-      "median_depth_usd": 7484187.27,
-      "spearman_r_logvol_vs_spread": -0.2038,
-      "p_value": 0.001368
+      "mean_spread": 0.00299,
+      "median_depth_usd": 5642942.22,
+      "spearman_r_logvol_vs_spread": -0.2326,
+      "p_value": 0.000213
     }
   },
   "primary_horizon": "7d",
@@ -68,8 +68,8 @@
     "30d": {
       "n_markets": 249,
       "brier": 0.073,
-      "brier_ci_low": 0.0522,
-      "brier_ci_high": 0.0959,
+      "brier_ci_low": 0.0507,
+      "brier_ci_high": 0.0954,
       "baseline_brier": 0.1348,
       "brier_skill_score": 0.4589,
       "log_loss": 0.2229,
@@ -91,7 +91,7 @@
           "bin_mid": 0.15,
           "mean_pred": 0.138,
           "actual_rate": 0.2941,
-          "ci_low": 0.1176,
+          "ci_low": 0.0868,
           "ci_high": 0.5294,
           "bias": 0.1561,
           "count": 17
@@ -121,9 +121,9 @@
           "bin_mid": 0.45,
           "mean_pred": 0.4539,
           "actual_rate": 0.6667,
-          "ci_low": 0.3333,
+          "ci_low": 0.1667,
           "ci_high": 1.0,
-          "bias": 0.2128,
+          "bias": 0.2127,
           "count": 6
         },
         {
@@ -181,8 +181,8 @@
     "7d": {
       "n_markets": 262,
       "brier": 0.0573,
-      "brier_ci_low": 0.0372,
-      "brier_ci_high": 0.0782,
+      "brier_ci_low": 0.0376,
+      "brier_ci_high": 0.0772,
       "baseline_brier": 0.1447,
       "brier_skill_score": 0.6039,
       "log_loss": 0.1815,
@@ -195,7 +195,7 @@
           "mean_pred": 0.0102,
           "actual_rate": 0.0249,
           "ci_low": 0.005,
-          "ci_high": 0.0448,
+          "ci_high": 0.0498,
           "bias": 0.0147,
           "count": 201
         },
@@ -205,7 +205,7 @@
           "mean_pred": 0.1609,
           "actual_rate": 0.2222,
           "ci_low": 0.0,
-          "ci_high": 0.5556,
+          "ci_high": 0.4444,
           "bias": 0.0613,
           "count": 9
         },
@@ -215,7 +215,7 @@
           "mean_pred": 0.2343,
           "actual_rate": 0.625,
           "ci_low": 0.25,
-          "ci_high": 0.875,
+          "ci_high": 0.9406,
           "bias": 0.3907,
           "count": 8
         },
@@ -272,11 +272,11 @@
         {
           "bin_label": "80\u201390%",
           "bin_mid": 0.85,
-          "mean_pred": 0.8437,
+          "mean_pred": 0.8438,
           "actual_rate": 1.0,
           "ci_low": 1.0,
           "ci_high": 1.0,
-          "bias": 0.1563,
+          "bias": 0.1562,
           "count": 6
         },
         {
@@ -294,8 +294,8 @@
     "24h": {
       "n_markets": 268,
       "brier": 0.0305,
-      "brier_ci_low": 0.0178,
-      "brier_ci_high": 0.0449,
+      "brier_ci_low": 0.0179,
+      "brier_ci_high": 0.0466,
       "baseline_brier": 0.147,
       "brier_skill_score": 0.7926,
       "log_loss": 0.1009,
@@ -308,7 +308,7 @@
           "mean_pred": 0.0082,
           "actual_rate": 0.0145,
           "ci_low": 0.0,
-          "ci_high": 0.0338,
+          "ci_high": 0.0315,
           "bias": 0.0063,
           "count": 207
         },
@@ -407,8 +407,8 @@
     "6h": {
       "n_markets": 268,
       "brier": 0.0194,
-      "brier_ci_low": 0.0114,
-      "brier_ci_high": 0.03,
+      "brier_ci_low": 0.0107,
+      "brier_ci_high": 0.029,
       "baseline_brier": 0.1494,
       "brier_skill_score": 0.8702,
       "log_loss": 0.0629,
@@ -523,8 +523,8 @@
       "category": "finance",
       "n_markets": 40,
       "brier": 0.0133,
-      "brier_ci_low": 0.0016,
-      "brier_ci_high": 0.0293,
+      "brier_ci_low": 0.0015,
+      "brier_ci_high": 0.0278,
       "baseline_brier": 0.1875,
       "brier_skill_score": 0.9293,
       "log_loss": 0.0578,
@@ -536,7 +536,7 @@
       "n_markets": 19,
       "brier": 0.0137,
       "brier_ci_low": 0.0001,
-      "brier_ci_high": 0.0355,
+      "brier_ci_high": 0.0401,
       "baseline_brier": 0.0499,
       "brier_skill_score": 0.7258,
       "log_loss": 0.0542,
@@ -547,8 +547,8 @@
       "category": "sports",
       "n_markets": 108,
       "brier": 0.0151,
-      "brier_ci_low": 0.005,
-      "brier_ci_high": 0.0312,
+      "brier_ci_low": 0.0051,
+      "brier_ci_high": 0.0311,
       "baseline_brier": 0.0442,
       "brier_skill_score": 0.6584,
       "log_loss": 0.056,
@@ -560,7 +560,7 @@
       "n_markets": 15,
       "brier": 0.0319,
       "brier_ci_low": 0.0004,
-      "brier_ci_high": 0.0883,
+      "brier_ci_high": 0.0871,
       "baseline_brier": 0.0622,
       "brier_skill_score": 0.4879,
       "log_loss": 0.0993,
@@ -571,8 +571,8 @@
       "category": "politics",
       "n_markets": 79,
       "brier": 0.1518,
-      "brier_ci_low": 0.0927,
-      "brier_ci_high": 0.2152,
+      "brier_ci_low": 0.091,
+      "brier_ci_high": 0.2113,
       "baseline_brier": 0.2288,
       "brier_skill_score": 0.3367,
       "log_loss": 0.4585,
@@ -585,8 +585,8 @@
       "volume_tier": "tier_1_mega",
       "n_markets": 262,
       "brier": 0.0573,
-      "brier_ci_low": 0.0372,
-      "brier_ci_high": 0.0782,
+      "brier_ci_low": 0.0376,
+      "brier_ci_high": 0.0772,
       "baseline_brier": 0.1447,
       "brier_skill_score": 0.6039,
       "log_loss": 0.1815,
@@ -668,15 +668,6 @@
       "volume_usd": 49036513.61
     },
     {
-      "market_id": "601819",
-      "question": "Will Luiz In\u00e1cio Lula da Silva win the 2026 Brazilian presidential election?",
-      "category": "politics",
-      "price": 0.205,
-      "resolved_outcome": 1,
-      "sq_error": 0.632,
-      "volume_usd": 48514562.18
-    },
-    {
       "market_id": "916732",
       "question": "Khamenei out as Supreme Leader of Iran by March 31?",
       "category": "politics",
@@ -684,6 +675,15 @@
       "resolved_outcome": 1,
       "sq_error": 0.632,
       "volume_usd": 63238697.72
+    },
+    {
+      "market_id": "601819",
+      "question": "Will Luiz In\u00e1cio Lula da Silva win the 2026 Brazilian presidential election?",
+      "category": "politics",
+      "price": 0.205,
+      "resolved_outcome": 1,
+      "sq_error": 0.632,
+      "volume_usd": 48514562.18
     },
     {
       "market_id": "558934",

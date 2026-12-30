@@ -53,12 +53,12 @@
     },
     {
       "offset_hours": 48,
-      "n_events": 1182,
-      "mean_signed_move": -0.01013,
-      "std_signed_move": 0.1162,
-      "reversion_rate": 0.5448,
-      "ci_low": -0.01676,
-      "ci_high": -0.00351,
+      "n_events": 1183,
+      "mean_signed_move": -0.01018,
+      "std_signed_move": 0.11617,
+      "reversion_rate": 0.5452,
+      "ci_low": -0.0168,
+      "ci_high": -0.00356,
       "interpretation": "mean_reversion"
     },
     {
