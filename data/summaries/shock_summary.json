@@ -1,13 +1,13 @@
 {
-  "total_shocks": 1266,
-  "active_shocks": 155,
+  "total_shocks": 1265,
+  "active_shocks": 154,
   "resolved_shocks": 1111,
   "shocks_by_category": {
     "politics": 493,
     "finance": 242,
     "crypto": 183,
     "news": 182,
-    "sports": 118,
+    "sports": 117,
     "tech": 48
   },
   "event_study": [
@@ -63,12 +63,12 @@
     },
     {
       "offset_hours": 72,
-      "n_events": 1175,
-      "mean_signed_move": -0.00883,
-      "std_signed_move": 0.13494,
-      "reversion_rate": 0.526,
-      "ci_low": -0.01655,
-      "ci_high": -0.00112,
+      "n_events": 1176,
+      "mean_signed_move": -0.00888,
+      "std_signed_move": 0.13489,
+      "reversion_rate": 0.5264,
+      "ci_low": -0.01659,
+      "ci_high": -0.00117,
       "interpretation": "mean_reversion"
     }
   ]
