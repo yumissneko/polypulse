@@ -1,13 +1,13 @@
 {
-  "total_shocks": 1265,
-  "active_shocks": 154,
+  "total_shocks": 1266,
+  "active_shocks": 155,
   "resolved_shocks": 1111,
   "shocks_by_category": {
     "politics": 493,
     "finance": 242,
     "crypto": 183,
     "news": 182,
-    "sports": 117,
+    "sports": 118,
     "tech": 48
   },
   "event_study": [
