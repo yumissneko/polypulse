@@ -1,63 +1,63 @@
 {
-  "built_at_utc": "2026-12-31T19:54:57.087246+00:00",
+  "built_at_utc": "2027-01-01T07:00:56.846725+00:00",
   "duckdb_path": "polypulse.duckdb",
   "table_counts": {
     "dim_categories": 6,
-    "dim_events": 349,
-    "dim_markets": 1000,
-    "fct_quotes": 384,
-    "fct_price_history": 275008,
+    "dim_events": 351,
+    "dim_markets": 1002,
+    "fct_quotes": 464,
+    "fct_price_history": 284139,
     "fct_resolved_outcomes": 600
   },
   "category_summary": [
     {
       "category": "politics",
-      "market_count": 390,
-      "active_count": 222.0,
+      "market_count": 391,
+      "active_count": 223.0,
       "resolved_count": 168.0,
-      "total_volume_usd": 14745964358.82
+      "total_volume_usd": 14756079660.34
     },
     {
       "category": "sports",
-      "market_count": 271,
-      "active_count": 65.0,
+      "market_count": 272,
+      "active_count": 66.0,
       "resolved_count": 206.0,
-      "total_volume_usd": 11363042110.12
+      "total_volume_usd": 11366628923.01
     },
     {
       "category": "finance",
       "market_count": 120,
       "active_count": 26.0,
       "resolved_count": 94.0,
-      "total_volume_usd": 4534989422.84
+      "total_volume_usd": 4535341654.93
     },
     {
       "category": "news",
       "market_count": 168,
       "active_count": 53.0,
       "resolved_count": 115.0,
-      "total_volume_usd": 3878472418.68
+      "total_volume_usd": 3878821277.31
     },
     {
       "category": "crypto",
       "market_count": 41,
       "active_count": 26.0,
       "resolved_count": 15.0,
-      "total_volume_usd": 835598913.99
+      "total_volume_usd": 835850933.57
     },
     {
       "category": "tech",
       "market_count": 10,
       "active_count": 8.0,
       "resolved_count": 2.0,
-      "total_volume_usd": 167624915.14
+      "total_volume_usd": 167624958.38
     }
   ],
   "null_profile": {
     "markets_missing_price_0": 0,
     "markets_missing_end_ts": 8,
     "markets_non_binary": 0,
-    "quotes_one_sided": 82
+    "quotes_one_sided": 123
   },
   "quality_checks": [
     {

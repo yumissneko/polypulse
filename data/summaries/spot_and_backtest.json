@@ -5,137 +5,137 @@
       "question": "Will Satoshi move any Bitcoin in 2026?",
       "ticker": "BTC-USD",
       "ticker_label": "Bitcoin (BTC-USD)",
-      "n_hours": 804,
+      "n_hours": 816,
       "peak_lag": {
         "lag_hours": -10,
-        "corr": -0.1359,
-        "n_obs": 793
+        "corr": -0.1358,
+        "n_obs": 805
       },
       "lags": [
         {
           "lag_hours": -12,
           "corr": 0.0012,
-          "n_obs": 791
+          "n_obs": 803
         },
         {
           "lag_hours": -11,
-          "corr": -0.0041,
-          "n_obs": 792
+          "corr": -0.004,
+          "n_obs": 804
         },
         {
           "lag_hours": -10,
-          "corr": -0.1359,
-          "n_obs": 793
+          "corr": -0.1358,
+          "n_obs": 805
         },
         {
           "lag_hours": -9,
-          "corr": 0.0516,
-          "n_obs": 794
+          "corr": 0.0514,
+          "n_obs": 806
         },
         {
           "lag_hours": -8,
           "corr": -0.0305,
-          "n_obs": 795
+          "n_obs": 807
         },
         {
           "lag_hours": -7,
-          "corr": -0.0425,
-          "n_obs": 796
+          "corr": -0.0423,
+          "n_obs": 808
         },
         {
           "lag_hours": -6,
-          "corr": -0.0174,
-          "n_obs": 797
+          "corr": -0.0173,
+          "n_obs": 809
         },
         {
           "lag_hours": -5,
-          "corr": 0.0376,
-          "n_obs": 798
+          "corr": 0.0374,
+          "n_obs": 810
         },
         {
           "lag_hours": -4,
           "corr": 0.0389,
-          "n_obs": 799
+          "n_obs": 811
         },
         {
           "lag_hours": -3,
           "corr": -0.0317,
-          "n_obs": 800
+          "n_obs": 812
         },
         {
           "lag_hours": -2,
           "corr": 0.0326,
-          "n_obs": 801
+          "n_obs": 813
         },
         {
           "lag_hours": -1,
           "corr": -0.0568,
-          "n_obs": 802
+          "n_obs": 814
         },
         {
           "lag_hours": 0,
-          "corr": -0.1174,
-          "n_obs": 803
+          "corr": -0.1173,
+          "n_obs": 815
         },
         {
           "lag_hours": 1,
-          "corr": -0.0306,
-          "n_obs": 802
+          "corr": -0.0305,
+          "n_obs": 814
         },
         {
           "lag_hours": 2,
           "corr": 0.0337,
-          "n_obs": 801
+          "n_obs": 813
         },
         {
           "lag_hours": 3,
           "corr": 0.0322,
-          "n_obs": 800
+          "n_obs": 812
         },
         {
           "lag_hours": 4,
           "corr": 0.0067,
-          "n_obs": 799
+          "n_obs": 811
         },
         {
           "lag_hours": 5,
-          "corr": -0.0269,
-          "n_obs": 798
+          "corr": -0.0267,
+          "n_obs": 810
         },
         {
           "lag_hours": 6,
-          "corr": 0.0324,
-          "n_obs": 797
+          "corr": 0.0322,
+          "n_obs": 809
         },
         {
           "lag_hours": 7,
-          "corr": -0.1097,
-          "n_obs": 796
+          "corr": -0.109,
+          "n_obs": 808
         },
         {
           "lag_hours": 8,
-          "corr": 0.1029,
-          "n_obs": 795
+          "corr": 0.1023,
+          "n_obs": 807
         },
         {
           "lag_hours": 9,
-          "corr": -0.0609,
-          "n_obs": 794
+          "corr": -0.0605,
+          "n_obs": 806
         },
         {
           "lag_hours": 10,
-          "corr": -0.1245,
-          "n_obs": 793
+          "corr": -0.1235,
+          "n_obs": 805
         },
         {
           "lag_hours": 11,
-          "corr": 0.0171,
-          "n_obs": 792
+          "corr": 0.017,
+          "n_obs": 804
         },
         {
           "lag_hours": 12,
-          "corr": -0.1213,
-          "n_obs": 791
+          "corr": -0.1206,
+          "n_obs": 803
         }
       ]
     },

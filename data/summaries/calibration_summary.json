@@ -1,47 +1,47 @@
 {
   "structure": {
-    "total_markets": 1000,
-    "total_volume_usd": 35525692139.59,
-    "volume_gini": 0.5684,
-    "top_10pct_volume_share": 0.4335,
+    "total_markets": 1002,
+    "total_volume_usd": 35540347407.53,
+    "volume_gini": 0.5689,
+    "top_10pct_volume_share": 0.4354,
     "category_breakdown": [
       {
         "category": "politics",
-        "markets": 390,
-        "active": 222,
-        "total_volume_usd": 14745964358.819849,
-        "median_volume_usd": 19915272.9358735,
-        "volume_share": 0.4151
+        "markets": 391,
+        "active": 223,
+        "total_volume_usd": 14756079660.335585,
+        "median_volume_usd": 19841133.425371,
+        "volume_share": 0.4152
       },
       {
         "category": "sports",
-        "markets": 271,
-        "active": 65,
-        "total_volume_usd": 11363042110.118248,
-        "median_volume_usd": 27745325.144072264,
-        "volume_share": 0.3199
+        "markets": 272,
+        "active": 66,
+        "total_volume_usd": 11366628923.007723,
+        "median_volume_usd": 27730863.198312648,
+        "volume_share": 0.3198
       },
       {
         "category": "finance",
         "markets": 120,
         "active": 26,
-        "total_volume_usd": 4534989422.843503,
+        "total_volume_usd": 4535341654.928027,
         "median_volume_usd": 25565393.932416506,
-        "volume_share": 0.1277
+        "volume_share": 0.1276
       },
       {
         "category": "news",
         "markets": 168,
         "active": 53,
-        "total_volume_usd": 3878472418.6776876,
+        "total_volume_usd": 3878821277.311866,
         "median_volume_usd": 19940395.375804164,
-        "volume_share": 0.1092
+        "volume_share": 0.1091
       },
       {
         "category": "crypto",
         "markets": 41,
         "active": 26,
-        "total_volume_usd": 835598913.9883206,
+        "total_volume_usd": 835850933.5683205,
         "median_volume_usd": 5874670.971551,
         "volume_share": 0.0235
       },
@@ -49,18 +49,18 @@
         "category": "tech",
         "markets": 10,
         "active": 8,
-        "total_volume_usd": 167624915.138968,
+        "total_volume_usd": 167624958.378968,
         "median_volume_usd": 2122159.1936875,
         "volume_share": 0.0047
       }
     ],
     "liquidity_efficiency": {
-      "n_quotes": 302,
+      "n_quotes": 341,
       "median_spread": 0.001,
-      "mean_spread": 0.00302,
-      "median_depth_usd": 8047852.15,
-      "spearman_r_logvol_vs_spread": -0.2171,
-      "p_value": 0.000143
+      "mean_spread": 0.00308,
+      "median_depth_usd": 11359835.29,
+      "spearman_r_logvol_vs_spread": -0.2092,
+      "p_value": 9.9e-05
     }
   },
   "primary_horizon": "7d",
@@ -68,8 +68,8 @@
     "30d": {
       "n_markets": 249,
       "brier": 0.073,
-      "brier_ci_low": 0.0507,
-      "brier_ci_high": 0.0966,
+      "brier_ci_low": 0.0497,
+      "brier_ci_high": 0.0992,
       "baseline_brier": 0.1348,
       "brier_skill_score": 0.4589,
       "log_loss": 0.2229,
@@ -92,7 +92,7 @@
           "mean_pred": 0.138,
           "actual_rate": 0.2941,
           "ci_low": 0.1176,
-          "ci_high": 0.5294,
+          "ci_high": 0.4706,
           "bias": 0.1561,
           "count": 17
         },
@@ -181,8 +181,8 @@
     "7d": {
       "n_markets": 262,
       "brier": 0.0573,
-      "brier_ci_low": 0.0379,
-      "brier_ci_high": 0.0787,
+      "brier_ci_low": 0.0384,
+      "brier_ci_high": 0.0794,
       "baseline_brier": 0.1447,
       "brier_skill_score": 0.6039,
       "log_loss": 0.1815,
@@ -215,7 +215,7 @@
           "mean_pred": 0.2343,
           "actual_rate": 0.625,
           "ci_low": 0.25,
-          "ci_high": 0.875,
+          "ci_high": 0.9406,
           "bias": 0.3907,
           "count": 8
         },
@@ -294,8 +294,8 @@
     "24h": {
       "n_markets": 268,
       "brier": 0.0305,
-      "brier_ci_low": 0.0165,
-      "brier_ci_high": 0.0449,
+      "brier_ci_low": 0.0177,
+      "brier_ci_high": 0.0447,
       "baseline_brier": 0.147,
       "brier_skill_score": 0.7926,
       "log_loss": 0.1009,
@@ -308,7 +308,7 @@
           "mean_pred": 0.0082,
           "actual_rate": 0.0145,
           "ci_low": 0.0,
-          "ci_high": 0.0338,
+          "ci_high": 0.029,
           "bias": 0.0063,
           "count": 207
         },
@@ -408,7 +408,7 @@
       "n_markets": 268,
       "brier": 0.0194,
       "brier_ci_low": 0.0109,
-      "brier_ci_high": 0.0288,
+      "brier_ci_high": 0.0303,
       "baseline_brier": 0.1494,
       "brier_skill_score": 0.8702,
       "log_loss": 0.0629,
@@ -523,8 +523,8 @@
       "category": "finance",
       "n_markets": 40,
       "brier": 0.0133,
-      "brier_ci_low": 0.0018,
-      "brier_ci_high": 0.0303,
+      "brier_ci_low": 0.0015,
+      "brier_ci_high": 0.0281,
       "baseline_brier": 0.1875,
       "brier_skill_score": 0.9293,
       "log_loss": 0.0578,
@@ -535,8 +535,8 @@
       "category": "news",
       "n_markets": 19,
       "brier": 0.0137,
-      "brier_ci_low": 0.0001,
-      "brier_ci_high": 0.0355,
+      "brier_ci_low": 0.0002,
+      "brier_ci_high": 0.0434,
       "baseline_brier": 0.0499,
       "brier_skill_score": 0.7258,
       "log_loss": 0.0542,
@@ -548,7 +548,7 @@
       "n_markets": 108,
       "brier": 0.0151,
       "brier_ci_low": 0.005,
-      "brier_ci_high": 0.0289,
+      "brier_ci_high": 0.0299,
       "baseline_brier": 0.0442,
       "brier_skill_score": 0.6584,
       "log_loss": 0.056,
@@ -560,7 +560,7 @@
       "n_markets": 15,
       "brier": 0.0319,
       "brier_ci_low": 0.0004,
-      "brier_ci_high": 0.0901,
+      "brier_ci_high": 0.0865,
       "baseline_brier": 0.0622,
       "brier_skill_score": 0.4879,
       "log_loss": 0.0993,
@@ -571,8 +571,8 @@
       "category": "politics",
       "n_markets": 79,
       "brier": 0.1518,
-      "brier_ci_low": 0.0994,
-      "brier_ci_high": 0.2248,
+      "brier_ci_low": 0.0897,
+      "brier_ci_high": 0.2134,
       "baseline_brier": 0.2288,
       "brier_skill_score": 0.3367,
       "log_loss": 0.4585,
@@ -585,8 +585,8 @@
       "volume_tier": "tier_1_mega",
       "n_markets": 262,
       "brier": 0.0573,
-      "brier_ci_low": 0.0379,
-      "brier_ci_high": 0.0787,
+      "brier_ci_low": 0.0384,
+      "brier_ci_high": 0.0794,
       "baseline_brier": 0.1447,
       "brier_skill_score": 0.6039,
       "log_loss": 0.1815,
