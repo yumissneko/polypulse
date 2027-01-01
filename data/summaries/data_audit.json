@@ -1,63 +1,63 @@
 {
-  "built_at_utc": "2027-01-01T07:00:56.846725+00:00",
+  "built_at_utc": "2027-01-01T19:56:08.413354+00:00",
   "duckdb_path": "polypulse.duckdb",
   "table_counts": {
     "dim_categories": 6,
-    "dim_events": 351,
-    "dim_markets": 1002,
-    "fct_quotes": 464,
-    "fct_price_history": 284139,
-    "fct_resolved_outcomes": 600
+    "dim_events": 352,
+    "dim_markets": 1004,
+    "fct_quotes": 503,
+    "fct_price_history": 316149,
+    "fct_resolved_outcomes": 605
   },
   "category_summary": [
     {
       "category": "politics",
-      "market_count": 391,
-      "active_count": 223.0,
-      "resolved_count": 168.0,
-      "total_volume_usd": 14756079660.34
+      "market_count": 392,
+      "active_count": 221.0,
+      "resolved_count": 171.0,
+      "total_volume_usd": 14762230483.04
     },
     {
       "category": "sports",
       "market_count": 272,
       "active_count": 66.0,
       "resolved_count": 206.0,
-      "total_volume_usd": 11366628923.01
+      "total_volume_usd": 11368414144.55
     },
     {
       "category": "finance",
-      "market_count": 120,
-      "active_count": 26.0,
+      "market_count": 121,
+      "active_count": 27.0,
       "resolved_count": 94.0,
-      "total_volume_usd": 4535341654.93
+      "total_volume_usd": 4537877916.4
     },
     {
       "category": "news",
-      "market_count": 168,
-      "active_count": 53.0,
-      "resolved_count": 115.0,
-      "total_volume_usd": 3878821277.31
+      "market_count": 167,
+      "active_count": 50.0,
+      "resolved_count": 117.0,
+      "total_volume_usd": 3877258836.61
     },
     {
       "category": "crypto",
-      "market_count": 41,
-      "active_count": 26.0,
+      "market_count": 42,
+      "active_count": 27.0,
       "resolved_count": 15.0,
-      "total_volume_usd": 835850933.57
+      "total_volume_usd": 837643424.33
     },
     {
       "category": "tech",
       "market_count": 10,
       "active_count": 8.0,
       "resolved_count": 2.0,
-      "total_volume_usd": 167624958.38
+      "total_volume_usd": 167637912.44
     }
   ],
   "null_profile": {
     "markets_missing_price_0": 0,
     "markets_missing_end_ts": 8,
     "markets_non_binary": 0,
-    "quotes_one_sided": 123
+    "quotes_one_sided": 126
   },
   "quality_checks": [
     {

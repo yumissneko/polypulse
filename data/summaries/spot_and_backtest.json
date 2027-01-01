@@ -283,13 +283,13 @@
     "status": "ok",
     "strategy": "Fade longshots (YES <= 15% at 7d to resolution)",
     "spread_assumption": 0.02,
-    "train_n": 157,
-    "test_n": 105,
-    "test_trades": 79,
+    "train_n": 160,
+    "test_n": 107,
+    "test_trades": 83,
     "train_longshot_bias": -0.002,
-    "test_win_rate": 0.9367,
-    "avg_gross_edge_per_share": -0.0485,
-    "avg_net_edge_per_share": -0.0525,
+    "test_win_rate": 0.9398,
+    "avg_gross_edge_per_share": -0.046,
+    "avg_net_edge_per_share": -0.0499,
     "survives_spread": false
   }
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2027-01-01T07:00:57.822320+00:00",
+  "updated_at_utc": "2027-01-01T19:56:09.853174+00:00",
   "items": [
     {
       "shock_id": "2431412_1797364800",
@@ -66,6 +66,40 @@
           "title": "Best of 2026: SpaceXAI\u2019s Grok 4.5 Undercuts Anthropic and OpenAI on Coding Agent Pricing - DevOps.com",
           "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcFBYZEZhQW11bUNtTlVUbUowRVFrSUdjYkFhX2huNVRxOUI0YnMybXVza0RVMlc2ZWZPZTFFcnFrWXFUWXdKcFVZYURWdHhOZ3dlTjN6Wl9hVDN0UWJyX2wwR3RxZFY1bUE0MW5lbHFiOFlucE9CNDV1YUo4bDdUQi16ZW11ODVZdFZIUmFkeGJ2Um14cUFNbXVXM3h2OUpXeHFnbGhrZTE?oc=5",
           "published": "Sun, 27 Dec 2026 20:18:38 GMT"
+        }
+      ]
+    },
+    {
+      "shock_id": "8139997_1798639500",
+      "market_id": "8139997",
+      "question": "Israel x Iran ceasefire continues through January 2, 2027?",
+      "category": "politics",
+      "source": "active",
+      "timestamp_utc": "2026-12-30T14:05:00+00:00",
+      "price_before": 0.56,
+      "price_after": 0.905,
+      "delta_pp": 34.5,
+      "volume_usd": 1939832.06,
+      "liquidity_usd": 132694.17,
+      "driver_tag": "NEWS_CATALYST",
+      "explanation": "Repriced up 34.5 pp alongside active news coverage (3 recent headline(s) matched).",
+      "narrator": "rule_based",
+      "search_query": "Israel Iran ceasefire continues through",
+      "headlines": [
+        {
+          "title": "Polymarket Odds Today: Iran Ceasefire, OpenAI IPO, Rose Bowl - RG.org",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQa0VlVlViOHhJcm5iQWo0SzhMQVJYcW5kS21FVjdlSWkxUE5iV01GRzNuS0JHUkp1QUdDRXE2bkdzR20yVEZGX2xRQjU2Y21sdllOdEJqNVRUT1pOX29WdWZoaDRBamNaWGRKMEstTEpoM01vX3phYUtYZHNnTVRYNkFLV3ZIemZZOW1kT0ZaY1J1OU9VRVdSa190VkYyM1lPOUJIWlZxdnlKdXF3aWNRY0RZTzFGVmNwTGhiREF0RGhDUFBXUGQ0dGU4aG1rTlk?oc=5",
+          "published": "Wed, 30 Dec 2026 13:58:20 GMT"
+        },
+        {
+          "title": "Israel x Iran ceasefire continues through\u2026 Final Result & Prediction Market - CryptoSlate",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYVptXzhyOVZwRUlXdGVZcEk3bmwwNWtqSFppMXZ1WDRKa2ZLQ3NkMlU5QmRGdGxZa2VJRmQyeGYtNG9tbDZkS1hRMDhoell1eUNjMWNUSDc2bE14QTVxOFNNS0pReGVhTWt0cHhOeGpaVkJzUWF2Z3MtNFZEWXdNSGZrSTc1TGVzZndF?oc=5",
+          "published": "Wed, 23 Dec 2026 00:36:00 GMT"
+        },
+        {
+          "title": "Iran braces for possible new conflict with US and Israel despite diplomatic talks - Le Monde.fr",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQeWozTVJwa2dwelRCWUQ0aWQwemJxY1FBRVZJeTJ6ZXpYbm1Xb1pyQkpnd05TSVVtUmFsU21pTjd2UExQekMwbnlKOGJQRG5Ocjdpd2h2M0RPYWhnZVFXSzdwLWxqbmJmd2ZfenNzbTExT3RjUm5kWG9nX2h5LWM4TGRIcDBjaTJHUnZpMFhycFgzRGM1NHlKUnBjbzd0X1hYWEhfN0VvTnItUms5WS1OMkttcnlFdUhYRnQtTTdXR0FobmlrV1lFWGJsQlZLYmJwVmRKd2Y0U0xBbUhnMjlWMFVUdHJxbmJ4MzRn?oc=5",
+          "published": "Fri, 30 Oct 2026 07:00:00 GMT"
         }
       ]
     },
@@ -308,6 +342,40 @@
       ]
     },
     {
+      "shock_id": "8139997_1798682700",
+      "market_id": "8139997",
+      "question": "Israel x Iran ceasefire continues through January 2, 2027?",
+      "category": "politics",
+      "source": "active",
+      "timestamp_utc": "2026-12-31T02:05:00+00:00",
+      "price_before": 0.645,
+      "price_after": 0.755,
+      "delta_pp": 11.0,
+      "volume_usd": 1939832.06,
+      "liquidity_usd": 132694.17,
+      "driver_tag": "NEWS_CATALYST",
+      "explanation": "Repriced up 11.0 pp alongside active news coverage (3 recent headline(s) matched).",
+      "narrator": "rule_based",
+      "search_query": "Israel Iran ceasefire continues through",
+      "headlines": [
+        {
+          "title": "Polymarket Odds Today: Iran Ceasefire, OpenAI IPO, Rose Bowl - RG.org",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQa0VlVlViOHhJcm5iQWo0SzhMQVJYcW5kS21FVjdlSWkxUE5iV01GRzNuS0JHUkp1QUdDRXE2bkdzR20yVEZGX2xRQjU2Y21sdllOdEJqNVRUT1pOX29WdWZoaDRBamNaWGRKMEstTEpoM01vX3phYUtYZHNnTVRYNkFLV3ZIemZZOW1kT0ZaY1J1OU9VRVdSa190VkYyM1lPOUJIWlZxdnlKdXF3aWNRY0RZTzFGVmNwTGhiREF0RGhDUFBXUGQ0dGU4aG1rTlk?oc=5",
+          "published": "Wed, 30 Dec 2026 13:58:20 GMT"
+        },
+        {
+          "title": "Israel x Iran ceasefire continues through\u2026 Final Result & Prediction Market - CryptoSlate",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYVptXzhyOVZwRUlXdGVZcEk3bmwwNWtqSFppMXZ1WDRKa2ZLQ3NkMlU5QmRGdGxZa2VJRmQyeGYtNG9tbDZkS1hRMDhoell1eUNjMWNUSDc2bE14QTVxOFNNS0pReGVhTWt0cHhOeGpaVkJzUWF2Z3MtNFZEWXdNSGZrSTc1TGVzZndF?oc=5",
+          "published": "Wed, 23 Dec 2026 00:36:00 GMT"
+        },
+        {
+          "title": "Iran braces for possible new conflict with US and Israel despite diplomatic talks - Le Monde.fr",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQeWozTVJwa2dwelRCWUQ0aWQwemJxY1FBRVZJeTJ6ZXpYbm1Xb1pyQkpnd05TSVVtUmFsU21pTjd2UExQekMwbnlKOGJQRG5Ocjdpd2h2M0RPYWhnZVFXSzdwLWxqbmJmd2ZfenNzbTExT3RjUm5kWG9nX2h5LWM4TGRIcDBjaTJHUnZpMFhycFgzRGM1NHlKUnBjbzd0X1hYWEhfN0VvTnItUms5WS1OMkttcnlFdUhYRnQtTTdXR0FobmlrV1lFWGJsQlZLYmJwVmRKd2Y0U0xBbUhnMjlWMFVUdHJxbmJ4MzRn?oc=5",
+          "published": "Fri, 30 Oct 2026 07:00:00 GMT"
+        }
+      ]
+    },
+    {
       "shock_id": "1144471_1796468400",
       "market_id": "1144471",
       "question": "Will Satoshi move any Bitcoin in 2026?",
@@ -340,78 +408,10 @@
           "published": "Sun, 27 Dec 2026 18:00:52 GMT"
         }
       ]
-    },
-    {
-      "shock_id": "1144471_1796520600",
-      "market_id": "1144471",
-      "question": "Will Satoshi move any Bitcoin in 2026?",
-      "category": "crypto",
-      "source": "active",
-      "timestamp_utc": "2026-12-06T01:30:00+00:00",
-      "price_before": 0.53,
-      "price_after": 0.428,
-      "delta_pp": -10.2,
-      "volume_usd": 24717006.12,
-      "liquidity_usd": 241679.62,
-      "driver_tag": "CROSS_MARKET_MOVE",
-      "explanation": "Probability repriced -10.2 pp in a crypto market; verify concurrent spot-price momentum in the overlay tab.",
-      "narrator": "rule_based",
-      "search_query": "Satoshi move any Bitcoin",
-      "headlines": [
-        {
-          "title": "Satoshi Nakamoto Mystery Suddenly Deepens As Bitcoin Price Braces For Massive 2027 \u2018Shock\u2019 - Forbes",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMFQyT1hLNG05UEU4dU1SdDlSYkluNnd5TFNFaW92akF0WDRoeWhkVW5GbTNDZE1vUjQxeE5wY0VxWFEyRWJoS05Lc2ktamllNDM0ZnNiRy03cWotZE1Fbm1faEE2NF9ETFNDeWNEeHN6ejZXZVVLSmpsLS1XY05qanVhdFhZYkdtNEVYUDJxeGJHWGhnMHNLMzB5ZXpkRnoxMG45Um10YTREYlJKOHhNdmZIcjRNejZEMFpYUWNLUUFjYzVFeFluTUpmdVQ4RzB1YUljUGJRN2RxUjVJ?oc=5",
-          "published": "Sun, 27 Dec 2026 12:35:00 GMT"
-        },
-        {
-          "title": "Bitcoin\u2019s Worst Nightmare: Satoshi\u2019s Return and a $52 Billion Paradox - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVC1vMzkxTVpSeldGQzRuZF9yeXFKeWhoek5rVnJ1REVmOHNaVnJEYzhXWl9fRG1aQU00Z1QwcUl3QjFabjE1X1lZR2NhQTZIWS1yWGtjcnVqcmgxS1pGSUJSaDN0ZkcwM0xmRzVJdVcxVDEwVHUwdkJ6WEZhOW85QWUtMzhQTXdYRDhpcWt4UkRtZ0MteFhBZWx4Smg4WkZJdDM0ZmdR?oc=5",
-          "published": "Fri, 25 Dec 2026 00:30:00 GMT"
-        },
-        {
-          "title": "Satoshi Moving Bitcoin in 2026? Polymarket Says Under 1% - FinanceFeeds",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOclBNSHprTjBMUWVhTmZpMXkzSFRsbzZkdUpTazdRSkFHTVRqeERMZWdObWg2bzVLSExoSGI5V1lfQ0QtVnZLMk9mcHZ3R2xHcE9vQ2tFLUEyVVRVZm42MGM5VjhsaTBhLV9Md2RJU3JoMUpTb3F1Q054aUoxOXpfTGlCN05pVEp5NzN0MlhMSkxteXlnX1dnVHpiSjREZ09EUlZyNVhnVVAzUVp1ZXRXNlBxRVpRNlJLc1lDam9UYk1wZDZSMUtUbg?oc=5",
-          "published": "Sun, 27 Dec 2026 18:00:52 GMT"
-        }
-      ]
-    },
-    {
-      "shock_id": "690683_1798036500",
-      "market_id": "690683",
-      "question": "Will Variational launch a token by December 31, 2026?",
-      "category": "news",
-      "source": "active",
-      "timestamp_utc": "2026-12-23T14:35:00+00:00",
-      "price_before": 0.2945,
-      "price_after": 0.1975,
-      "delta_pp": -9.7,
-      "volume_usd": 3357946.36,
-      "liquidity_usd": 145202.17,
-      "driver_tag": "NEWS_CATALYST",
-      "explanation": "Repriced down 9.7 pp alongside active news coverage (3 recent headline(s) matched).",
-      "narrator": "rule_based",
-      "search_query": "Variational launch token",
-      "headlines": [
-        {
-          "title": "Variational Sets Jan. 20 Launch for VAR Token on Arc - The Defiant",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZHpNSjlSSUtnLXNyODdRdGE3T25WbGdld1VGbDgwdFBFbWptbGMwNGxwRGM4a1pMVnlvZFBKaXZydzVkRlloY2ZueWtVdTE4a2tNMkQ3ZEdJYkJKcmlSZ0xHRUtVbjJVOG0tcEJxLWFaT1gxdDBXelR4U2ZIVHpRR2VNd2RLUFJrV1FWcmR3?oc=5",
-          "published": "Sun, 27 Dec 2026 12:56:10 GMT"
-        },
-        {
-          "title": "Variational to Launch VAR Token on Arc on January 20, 2027 - TradingView",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTkxsWTRNaWRnQko4cm1DT0R1OHlqczJJTnFmNzVVQjBQRUotT1E5X0lFMlN5dHBYR3NscWxsNFdna0x2cGZEV2cyZHUwRHpuSE02N0J1QTRVcWhlZDlUZDF1bDlLMDg0OFJqMnIxQ0pPb0NxM3NObnBySk5xaVVZTUpKQXFJajUxNlNzTDl6UnZrcFpOOEF0NV8wckFnbzNtam54LXdkUTJDTmhXTERVQnNmei16LXJpeWV5dg?oc=5",
-          "published": "Sun, 27 Dec 2026 05:10:00 GMT"
-        },
-        {
-          "title": "Variational to launch VAR token on January 20, 2027 - Cryptonews.net",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mNW45bm4yRVBtcHJNTGhObUZHMWR5RXk3ZVdVb0pzNm5pREVwcnZJbDB6eFdIWTdKSGJ2djJWbkdYTDFDUHJld0Zldlk0NlBSUmtYX2FRYU8yZw?oc=5",
-          "published": "Fri, 25 Dec 2026 02:41:04 GMT"
-        }
-      ]
     }
   ],
   "driver_counts": {
-    "NEWS_CATALYST": 7,
-    "CROSS_MARKET_MOVE": 5
+    "NEWS_CATALYST": 8,
+    "CROSS_MARKET_MOVE": 4
   }
 }
