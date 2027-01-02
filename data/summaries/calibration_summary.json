@@ -1,31 +1,31 @@
 {
   "structure": {
-    "total_markets": 1004,
-    "total_volume_usd": 35551062717.36,
-    "volume_gini": 0.5694,
-    "top_10pct_volume_share": 0.4353,
+    "total_markets": 1006,
+    "total_volume_usd": 35566310948.91,
+    "volume_gini": 0.5698,
+    "top_10pct_volume_share": 0.4351,
     "category_breakdown": [
       {
         "category": "politics",
-        "markets": 392,
-        "active": 221,
-        "total_volume_usd": 14762230483.035814,
-        "median_volume_usd": 19786259.110845998,
-        "volume_share": 0.4152
+        "markets": 394,
+        "active": 223,
+        "total_volume_usd": 14775481942.233694,
+        "median_volume_usd": 19771952.521134,
+        "volume_share": 0.4154
       },
       {
         "category": "sports",
         "markets": 272,
         "active": 66,
-        "total_volume_usd": 11368414144.547487,
+        "total_volume_usd": 11368614817.060698,
         "median_volume_usd": 27730863.198312648,
-        "volume_share": 0.3198
+        "volume_share": 0.3196
       },
       {
         "category": "finance",
         "markets": 121,
         "active": 27,
-        "total_volume_usd": 4537877916.402916,
+        "total_volume_usd": 4538688159.849108,
         "median_volume_usd": 25240782.288934,
         "volume_share": 0.1276
       },
@@ -33,15 +33,15 @@
         "category": "news",
         "markets": 167,
         "active": 50,
-        "total_volume_usd": 3877258836.60664,
+        "total_volume_usd": 3878213111.514226,
         "median_volume_usd": 19987092.112487588,
-        "volume_share": 0.1091
+        "volume_share": 0.109
       },
       {
         "category": "crypto",
         "markets": 42,
         "active": 27,
-        "total_volume_usd": 837643424.3256756,
+        "total_volume_usd": 837657085.5701386,
         "median_volume_usd": 5821627.985497,
         "volume_share": 0.0236
       },
@@ -49,18 +49,18 @@
         "category": "tech",
         "markets": 10,
         "active": 8,
-        "total_volume_usd": 167637912.440198,
+        "total_volume_usd": 167655832.685765,
         "median_volume_usd": 2122159.1936875,
         "volume_share": 0.0047
       }
     ],
     "liquidity_efficiency": {
-      "n_quotes": 377,
+      "n_quotes": 448,
       "median_spread": 0.001,
-      "mean_spread": 0.00305,
-      "median_depth_usd": 11639802.83,
-      "spearman_r_logvol_vs_spread": -0.2008,
-      "p_value": 8.6e-05
+      "mean_spread": 0.00315,
+      "median_depth_usd": 12131125.32,
+      "spearman_r_logvol_vs_spread": -0.2199,
+      "p_value": 3e-06
     }
   },
   "primary_horizon": "7d",
@@ -68,8 +68,8 @@
     "30d": {
       "n_markets": 254,
       "brier": 0.0715,
-      "brier_ci_low": 0.0517,
-      "brier_ci_high": 0.0947,
+      "brier_ci_low": 0.0507,
+      "brier_ci_high": 0.0969,
       "baseline_brier": 0.1327,
       "brier_skill_score": 0.4609,
       "log_loss": 0.2188,
@@ -82,7 +82,7 @@
           "mean_pred": 0.0118,
           "actual_rate": 0.0165,
           "ci_low": 0.0,
-          "ci_high": 0.033,
+          "ci_high": 0.0385,
           "bias": 0.0047,
           "count": 182
         },
@@ -92,7 +92,7 @@
           "mean_pred": 0.138,
           "actual_rate": 0.2941,
           "ci_low": 0.1176,
-          "ci_high": 0.4706,
+          "ci_high": 0.5294,
           "bias": 0.1561,
           "count": 17
         },
@@ -101,7 +101,7 @@
           "bin_mid": 0.25,
           "mean_pred": 0.2408,
           "actual_rate": 0.3529,
-          "ci_low": 0.1176,
+          "ci_low": 0.1765,
           "ci_high": 0.5882,
           "bias": 0.1122,
           "count": 17
@@ -151,8 +151,8 @@
           "bin_mid": 0.75,
           "mean_pred": 0.7411,
           "actual_rate": 0.625,
-          "ci_low": 0.25,
-          "ci_high": 0.9406,
+          "ci_low": 0.375,
+          "ci_high": 0.875,
           "bias": -0.1161,
           "count": 8
         },
@@ -181,7 +181,7 @@
     "7d": {
       "n_markets": 267,
       "brier": 0.0563,
-      "brier_ci_low": 0.0366,
+      "brier_ci_low": 0.0381,
       "brier_ci_high": 0.0768,
       "baseline_brier": 0.1426,
       "brier_skill_score": 0.6054,
@@ -205,7 +205,7 @@
           "mean_pred": 0.1609,
           "actual_rate": 0.2222,
           "ci_low": 0.0,
-          "ci_high": 0.5028,
+          "ci_high": 0.4444,
           "bias": 0.0613,
           "count": 9
         },
@@ -214,7 +214,7 @@
           "bin_mid": 0.25,
           "mean_pred": 0.2343,
           "actual_rate": 0.625,
-          "ci_low": 0.3094,
+          "ci_low": 0.25,
           "ci_high": 0.875,
           "bias": 0.3907,
           "count": 8
@@ -264,7 +264,7 @@
           "bin_mid": 0.75,
           "mean_pred": 0.753,
           "actual_rate": 0.6667,
-          "ci_low": 0.3333,
+          "ci_low": 0.2458,
           "ci_high": 1.0,
           "bias": -0.0863,
           "count": 6
@@ -294,8 +294,8 @@
     "24h": {
       "n_markets": 273,
       "brier": 0.0299,
-      "brier_ci_low": 0.0174,
-      "brier_ci_high": 0.0455,
+      "brier_ci_low": 0.0167,
+      "brier_ci_high": 0.0456,
       "baseline_brier": 0.1449,
       "brier_skill_score": 0.7935,
       "log_loss": 0.0991,
@@ -407,8 +407,8 @@
     "6h": {
       "n_markets": 273,
       "brier": 0.019,
-      "brier_ci_low": 0.0104,
-      "brier_ci_high": 0.0287,
+      "brier_ci_low": 0.0107,
+      "brier_ci_high": 0.029,
       "baseline_brier": 0.1473,
       "brier_skill_score": 0.8707,
       "log_loss": 0.0618,
@@ -524,7 +524,7 @@
       "n_markets": 21,
       "brier": 0.0124,
       "brier_ci_low": 0.0001,
-      "brier_ci_high": 0.0365,
+      "brier_ci_high": 0.034,
       "baseline_brier": 0.0454,
       "brier_skill_score": 0.7272,
       "log_loss": 0.0493,
@@ -535,8 +535,8 @@
       "category": "finance",
       "n_markets": 40,
       "brier": 0.0133,
-      "brier_ci_low": 0.0016,
-      "brier_ci_high": 0.0296,
+      "brier_ci_low": 0.0014,
+      "brier_ci_high": 0.0295,
       "baseline_brier": 0.1875,
       "brier_skill_score": 0.9293,
       "log_loss": 0.0578,
@@ -547,8 +547,8 @@
       "category": "sports",
       "n_markets": 108,
       "brier": 0.0151,
-      "brier_ci_low": 0.0046,
-      "brier_ci_high": 0.0294,
+      "brier_ci_low": 0.005,
+      "brier_ci_high": 0.0284,
       "baseline_brier": 0.0442,
       "brier_skill_score": 0.6584,
       "log_loss": 0.056,
@@ -560,7 +560,7 @@
       "n_markets": 15,
       "brier": 0.0319,
       "brier_ci_low": 0.0004,
-      "brier_ci_high": 0.087,
+      "brier_ci_high": 0.094,
       "baseline_brier": 0.0622,
       "brier_skill_score": 0.4879,
       "log_loss": 0.0993,
@@ -571,8 +571,8 @@
       "category": "politics",
       "n_markets": 82,
       "brier": 0.1462,
-      "brier_ci_low": 0.0878,
-      "brier_ci_high": 0.2049,
+      "brier_ci_low": 0.0945,
+      "brier_ci_high": 0.2095,
       "baseline_brier": 0.2249,
       "brier_skill_score": 0.3498,
       "log_loss": 0.4418,
@@ -585,7 +585,7 @@
       "volume_tier": "tier_1_mega",
       "n_markets": 267,
       "brier": 0.0563,
-      "brier_ci_low": 0.0366,
+      "brier_ci_low": 0.0381,
       "brier_ci_high": 0.0768,
       "baseline_brier": 0.1426,
       "brier_skill_score": 0.6054,
@@ -668,15 +668,6 @@
       "volume_usd": 49036513.61
     },
     {
-      "market_id": "601819",
-      "question": "Will Luiz In\u00e1cio Lula da Silva win the 2026 Brazilian presidential election?",
-      "category": "politics",
-      "price": 0.205,
-      "resolved_outcome": 1,
-      "sq_error": 0.632,
-      "volume_usd": 48514562.18
-    },
-    {
       "market_id": "916732",
       "question": "Khamenei out as Supreme Leader of Iran by March 31?",
       "category": "politics",
@@ -684,6 +675,15 @@
       "resolved_outcome": 1,
       "sq_error": 0.632,
       "volume_usd": 63238697.72
+    },
+    {
+      "market_id": "601819",
+      "question": "Will Luiz In\u00e1cio Lula da Silva win the 2026 Brazilian presidential election?",
+      "category": "politics",
+      "price": 0.205,
+      "resolved_outcome": 1,
+      "sq_error": 0.632,
+      "volume_usd": 48514562.18
     },
     {
       "market_id": "558934",

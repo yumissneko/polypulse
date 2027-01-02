@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2027-01-01T19:56:06.643389+00:00",
+  "updated_at_utc": "2027-01-02T06:30:25.729838+00:00",
   "files": [
     {
       "filename": "markets.parquet",
-      "rows": 1004,
+      "rows": 1006,
       "columns": [
         "market_id",
         "condition_id",
@@ -34,12 +34,12 @@
         "closed_time",
         "snapshot_ts"
       ],
-      "bytes": 203773,
-      "sha256": "db2a9f42adb58949d3984e61544b39b9b356541527ac464586bcd5f991db4cf7"
+      "bytes": 204198,
+      "sha256": "bd8ffa4153bdca4bcf3510339878a3ce5515b0bd3d921814e42a16af06b010ff"
     },
     {
       "filename": "quotes.parquet",
-      "rows": 503,
+      "rows": 583,
       "columns": [
         "market_id",
         "token_id",
@@ -55,12 +55,12 @@
         "ask_levels",
         "snapshot_date"
       ],
-      "bytes": 30879,
-      "sha256": "556ac63974952f0bb3f5c86dcd69a57d8cf1322a7bb172db158e9ec023c5266a"
+      "bytes": 33668,
+      "sha256": "cf73c45084c5212332ecb427c632ddd4f3af5c9c23a1918f0d3a64104a1c3f02"
     },
     {
       "filename": "price_history.parquet",
-      "rows": 316149,
+      "rows": 329697,
       "columns": [
         "market_id",
         "token_id",
@@ -69,13 +69,13 @@
         "price",
         "resolution_seconds"
       ],
-      "bytes": 594822,
-      "sha256": "389b40348dc8c3377f4b9c885aba0ca95fd094b4f1af75eb38021b563ae86300"
+      "bytes": 601987,
+      "sha256": "920049229e0ec47ca0dd827286b1b8056991488c567cb03e719e32c2e13c0eaa"
     }
   ],
-  "last_run_utc": "2027-01-01T19:55:45.357412+00:00",
+  "last_run_utc": "2027-01-02T06:30:03.027292+00:00",
   "categories": {
-    "politics": 392,
+    "politics": 394,
     "sports": 272,
     "news": 167,
     "finance": 121,

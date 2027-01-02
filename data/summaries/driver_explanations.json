@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2027-01-01T19:56:09.853174+00:00",
+  "updated_at_utc": "2027-01-02T06:30:28.244624+00:00",
   "items": [
     {
       "shock_id": "2431412_1797364800",
@@ -66,6 +66,40 @@
           "title": "Best of 2026: SpaceXAI\u2019s Grok 4.5 Undercuts Anthropic and OpenAI on Coding Agent Pricing - DevOps.com",
           "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcFBYZEZhQW11bUNtTlVUbUowRVFrSUdjYkFhX2huNVRxOUI0YnMybXVza0RVMlc2ZWZPZTFFcnFrWXFUWXdKcFVZYURWdHhOZ3dlTjN6Wl9hVDN0UWJyX2wwR3RxZFY1bUE0MW5lbHFiOFlucE9CNDV1YUo4bDdUQi16ZW11ODVZdFZIUmFkeGJ2Um14cUFNbXVXM3h2OUpXeHFnbGhrZTE?oc=5",
           "published": "Sun, 27 Dec 2026 20:18:38 GMT"
+        }
+      ]
+    },
+    {
+      "shock_id": "8114514_1798559400",
+      "market_id": "8114514",
+      "question": "Iran leadership change by January 31, 2027?",
+      "category": "politics",
+      "source": "active",
+      "timestamp_utc": "2026-12-29T15:50:00+00:00",
+      "price_before": 0.435,
+      "price_after": 0.045,
+      "delta_pp": -39.0,
+      "volume_usd": 1816883.1,
+      "liquidity_usd": 115531.64,
+      "driver_tag": "NEWS_CATALYST",
+      "explanation": "Repriced down 39.0 pp alongside active news coverage (3 recent headline(s) matched).",
+      "narrator": "rule_based",
+      "search_query": "Iran leadership change",
+      "headlines": [
+        {
+          "title": "Iran hardliners upset after sidelined reformist Khatami calls for change - Al Jazeera",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZDJaZXU2WFJnU2YyRy1reS1TVmh5RklCQnlTa09yRGUwWUc3MzFCZFNQcFlwUEhKUVNWLXMtM2VTTnRvUEM5cWh6dXp2MWNmcWYycVZ5QVcxeGNCQ3dDakx1TFR4OWRINExzQVY1TzFmQ1NNNHRqMERhWlFOaXEwZ1MxdTZWck9lOFRFbnFYLXdKLTJkVmZpTmJSX05zdDJEWVBxVDhLQzlBOS1YV2o3UVdVS2TSAboBQVVfeXFMTmlqczlYRnJDLTNRcFNKanBLVmpCRm5PN1JncW5zQmVpUWd2eTFPMDdDUUVEaHBiR2tuUmFYN25oa0hvSElGSUdrenpndUhGVlA5VmJFVEZoZkVJQkcxczl0WnJoOHVHVmFjSTd4U245SGhmN3lQYk55bEtJX2tDb1ltandBMjRXdDV1YW9nZ1VpTE9QZVJqR2o4V0xFXzdqRTNtQ3JOdDRDT1JPa3RWSERaVm1WVVZFTW1n?oc=5",
+          "published": "Tue, 15 Dec 2026 08:00:00 GMT"
+        },
+        {
+          "title": "Eisenkot breaks with Netanyahu on Iran regime change ahead of Trump talks - Iran International",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9PRkpqdkQzUHBXbVRxbEVyUjl1TGt1NkZNdFBVQjhnUC1zTDZrUGs4ekVsTGdCdHc4U0V1VndMeHIwenNwWkpZeVVwc2xrOG9BbXc?oc=5",
+          "published": "Sat, 19 Dec 2026 08:00:00 GMT"
+        },
+        {
+          "title": "COMMENTARY: New Israeli leadership may temper Iran war, not its path - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWmY4REdYNUNWMGo5Mk1YOVlTWUhQeHpld2RQd3IyT3JucUNTNXJPNmMxcUFBR21LelVFMmFMaGU0S1JCM3dvYVdzNWhZZ0N6em9YSmV0N2xaX0xlRHJUamxaRWdUZDgzQm1oY2x6Q2trLUhrVVdWQ19SanpuTVZNaTVJVG83SnozMTRtZTZCcnlza0gzS0x6OUgzOUtPM0tXandxRTBSVGFDMTdZa25uRV9iZGkxeHp1a2p0ODlqWk5yTk9JXzVuZi1WYw?oc=5",
+          "published": "Tue, 08 Dec 2026 08:00:00 GMT"
         }
       ]
     },
@@ -374,44 +408,10 @@
           "published": "Fri, 30 Oct 2026 07:00:00 GMT"
         }
       ]
-    },
-    {
-      "shock_id": "1144471_1796468400",
-      "market_id": "1144471",
-      "question": "Will Satoshi move any Bitcoin in 2026?",
-      "category": "crypto",
-      "source": "active",
-      "timestamp_utc": "2026-12-05T11:00:00+00:00",
-      "price_before": 0.07,
-      "price_after": 0.173,
-      "delta_pp": 10.3,
-      "volume_usd": 24717006.12,
-      "liquidity_usd": 241679.62,
-      "driver_tag": "CROSS_MARKET_MOVE",
-      "explanation": "Probability repriced +10.3 pp in a crypto market; verify concurrent spot-price momentum in the overlay tab.",
-      "narrator": "rule_based",
-      "search_query": "Satoshi move any Bitcoin",
-      "headlines": [
-        {
-          "title": "Satoshi Nakamoto Mystery Suddenly Deepens As Bitcoin Price Braces For Massive 2027 \u2018Shock\u2019 - Forbes",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMFQyT1hLNG05UEU4dU1SdDlSYkluNnd5TFNFaW92akF0WDRoeWhkVW5GbTNDZE1vUjQxeE5wY0VxWFEyRWJoS05Lc2ktamllNDM0ZnNiRy03cWotZE1Fbm1faEE2NF9ETFNDeWNEeHN6ejZXZVVLSmpsLS1XY05qanVhdFhZYkdtNEVYUDJxeGJHWGhnMHNLMzB5ZXpkRnoxMG45Um10YTREYlJKOHhNdmZIcjRNejZEMFpYUWNLUUFjYzVFeFluTUpmdVQ4RzB1YUljUGJRN2RxUjVJ?oc=5",
-          "published": "Sun, 27 Dec 2026 12:35:00 GMT"
-        },
-        {
-          "title": "Bitcoin\u2019s Worst Nightmare: Satoshi\u2019s Return and a $52 Billion Paradox - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVC1vMzkxTVpSeldGQzRuZF9yeXFKeWhoek5rVnJ1REVmOHNaVnJEYzhXWl9fRG1aQU00Z1QwcUl3QjFabjE1X1lZR2NhQTZIWS1yWGtjcnVqcmgxS1pGSUJSaDN0ZkcwM0xmRzVJdVcxVDEwVHUwdkJ6WEZhOW85QWUtMzhQTXdYRDhpcWt4UkRtZ0MteFhBZWx4Smg4WkZJdDM0ZmdR?oc=5",
-          "published": "Fri, 25 Dec 2026 00:30:00 GMT"
-        },
-        {
-          "title": "Satoshi Moving Bitcoin in 2026? Polymarket Says Under 1% - FinanceFeeds",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOclBNSHprTjBMUWVhTmZpMXkzSFRsbzZkdUpTazdRSkFHTVRqeERMZWdObWg2bzVLSExoSGI5V1lfQ0QtVnZLMk9mcHZ3R2xHcE9vQ2tFLUEyVVRVZm42MGM5VjhsaTBhLV9Md2RJU3JoMUpTb3F1Q054aUoxOXpfTGlCN05pVEp5NzN0MlhMSkxteXlnX1dnVHpiSjREZ09EUlZyNVhnVVAzUVp1ZXRXNlBxRVpRNlJLc1lDam9UYk1wZDZSMUtUbg?oc=5",
-          "published": "Sun, 27 Dec 2026 18:00:52 GMT"
-        }
-      ]
     }
   ],
   "driver_counts": {
-    "NEWS_CATALYST": 8,
-    "CROSS_MARKET_MOVE": 4
+    "NEWS_CATALYST": 9,
+    "CROSS_MARKET_MOVE": 3
   }
 }
